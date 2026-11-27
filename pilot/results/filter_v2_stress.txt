@@ -1,0 +1,10 @@
+
+[R] 200 random splits: mean gain +0.045, positive in 98%, worst -0.009, 5th pct +0.005
+[R] leave-one-question-out: 10 better / 3 same / 3 worse, mean +0.066
+[R] questions it hurts most: [(-0.129, 'Does the company encourage downstream partners to carry out climate-re'), (-0.048, 'Do the environmental/sustainability targets set by the company referen'), (-0.042, 'Do the environmental/sustainability targets set by the company align w')]
+
+[G] 200 random splits: mean gain +0.060, positive in 92%, worst -0.025, 5th pct -0.002
+[G] leave-one-question-out: 8 better / 3 same / 5 worse, mean +0.088
+[G] questions it hurts most: [(-0.08, 'Has the company identified any synergies between its climate change ad'), (-0.071, 'Does the company report short-term actions taken or planned to reduce '), (-0.062, 'Does the company identify any impacts of its business activities on th')]
+
+[R, gold = relevance 3 only] A 0.813 -> hybrid 0.859 (+0.046), n=92

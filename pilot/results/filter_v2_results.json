@@ -1,0 +1,6266 @@
+{
+ "R": {
+  "A": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {},
+     "tune_cr50": 0.7684366391184573
+    },
+    {
+     "fold": 1,
+     "params": {},
+     "tune_cr50": 0.8070951107715814
+    }
+   ],
+   "cr20": {
+    "mean": 0.5857949412827461,
+    "ci95_low": 0.5175342340878958,
+    "ci95_high": 0.6576669552669553,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7898088023088023,
+    "ci95_low": 0.7398065643461382,
+    "ci95_high": 0.8365536340381381,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9330450263377092,
+    "ci95_low": 0.9155223746446134,
+    "ci95_high": 0.9541005614687399,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8726551226551227
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.8854166666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8404761904761905
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.5740740740740741
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8282312925170068
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8448773448773448
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.75
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7332722832722832
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7923076923076924
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.22281846240179573,
+    "ci95_low": 0.07196969696969698,
+    "ci95_high": 0.3986163720538718,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    0,
+    16,
+    0
+   ]
+  },
+  "B_leaf": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.5543901920318604,
+      "lam": 3
+     },
+     "tune_cr50": 0.7405578512396692
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.5543901920318604,
+      "lam": 2
+     },
+     "tune_cr50": 0.8042648119854002
+    }
+   ],
+   "cr20": {
+    "mean": 0.5768647567428055,
+    "ci95_low": 0.5107226733546827,
+    "ci95_high": 0.6481191193672778,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7621697521087766,
+    "ci95_low": 0.7093332762145262,
+    "ci95_high": 0.8166720364116608,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.8811254238083506,
+    "ci95_low": 0.8369349536097582,
+    "ci95_high": 0.9280394142435735,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.09482836495031617,
+    "ci95_low": 0.04246022110189497,
+    "ci95_high": 0.14236148334349902,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.6294316170956034,
+    "ci95_low": 0.5568280998962807,
+    "ci95_high": 0.7104800400259617,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.02763905020002581,
+    "ci95_low": -0.05618443615240796,
+    "ci95_high": -0.0014005602240896365,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": true
+   },
+   "diff_cr20": {
+    "mean_diff": -0.008930184539940638,
+    "ci95_low": -0.029957118933200196,
+    "ci95_high": 0.0046301221434200115,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.050011583550522334,
+    "ci95_low": 0.02881962061434558,
+    "ci95_high": 0.07198970529573949,
+    "n_units": 103,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8726551226551227
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.8020833333333334
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8404761904761905
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     0.5
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6111111111111112
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8282312925170068
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8448773448773448
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.75
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.6474053724053724
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7064102564102565
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.2644851290684624,
+    "ci95_low": 0.08333333333333333,
+    "ci95_high": 0.44753086419753085,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.041666666666666664,
+    "ci95_low": 0.0,
+    "ci95_high": 0.125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    1,
+    11,
+    4
+   ]
+  },
+  "soft_route": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.5
+     },
+     "tune_cr50": 0.809203069657615
+    },
+    {
+     "fold": 1,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.3
+     },
+     "tune_cr50": 0.8442332993803582
+    }
+   ],
+   "cr20": {
+    "mean": 0.5831330142305753,
+    "ci95_low": 0.5146818149608328,
+    "ci95_high": 0.6550693971639254,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8181325449618132,
+    "ci95_low": 0.7706002820895993,
+    "ci95_high": 0.8683120360403115,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.937213306115745,
+    "ci95_low": 0.9150605266955267,
+    "ci95_high": 0.961711694580626,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.028323742653010946,
+    "ci95_low": -0.0046630296039686,
+    "ci95_high": 0.07543136558904898,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.0026619270521709543,
+    "ci95_low": -0.05087546536364846,
+    "ci95_high": 0.05600756373256362,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.043556037026250875,
+    "ci95_low": -0.16340217861786077,
+    "ci95_high": 0.06015706825599387,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8625541125541125
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.838474025974026
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.875
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     1.0
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8511904761904763
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6851851851851852
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8460884353741497
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8535353535353536
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.6896825396825397
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8403846153846154
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.4058992704826038,
+    "ci95_low": 0.21994686447811448,
+    "ci95_high": 0.5710648148148144,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.18308080808080807,
+    "ci95_low": 0.030303030303030304,
+    "ci95_high": 0.393939393939394,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    7,
+    5,
+    4
+   ]
+  },
+  "soft_route_cal": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "mix": 1.0,
+      "T": 0.02,
+      "alpha": 0.8
+     },
+     "tune_cr50": 0.8023415977961433
+    },
+    {
+     "fold": 1,
+     "params": {
+      "mix": 0.5,
+      "T": 0.02,
+      "alpha": 1.2
+     },
+     "tune_cr50": 0.853405377302436
+    }
+   ],
+   "cr20": {
+    "mean": 0.5686305564354346,
+    "ci95_low": 0.5149948781525273,
+    "ci95_high": 0.6289777751256447,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7990491441710954,
+    "ci95_low": 0.7366030999421409,
+    "ci95_high": 0.8516086210568463,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.936102898907777,
+    "ci95_low": 0.9082884496343303,
+    "ci95_high": 0.9669827149925375,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.00924034186229308,
+    "ci95_low": -0.02487468839630364,
+    "ci95_high": 0.03237900755576243,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.017164384847311677,
+    "ci95_low": -0.07002839900404821,
+    "ci95_high": 0.02510864135864136,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.215232324302155,
+    "ci95_low": -0.3995347436327077,
+    "ci95_high": -0.056569923361931194,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8481240981240982
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8455762987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.8476190476190476
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.875
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6964285714285714
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8535714285714284
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.49999999999999994
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.5833333333333334
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9141156462585034
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8492063492063491
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.775
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7881868131868133
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8500000000000001
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.41536896745230073,
+    "ci95_low": 0.20549242424242423,
+    "ci95_high": 0.5939955106621773,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.19255050505050506,
+    "ci95_low": -0.0018939393939394016,
+    "ci95_high": 0.42676767676767674,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    9,
+    3,
+    4
+   ]
+  },
+  "soft_route_2lvl": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.5,
+      "gamma": 0.0
+     },
+     "tune_cr50": 0.809203069657615
+    },
+    {
+     "fold": 1,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.3,
+      "gamma": 0.0
+     },
+     "tune_cr50": 0.8442332993803582
+    }
+   ],
+   "cr20": {
+    "mean": 0.5831330142305753,
+    "ci95_low": 0.5146818149608328,
+    "ci95_high": 0.6550693971639254,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8181325449618132,
+    "ci95_low": 0.7706002820895993,
+    "ci95_high": 0.8683120360403115,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.937213306115745,
+    "ci95_low": 0.9150605266955267,
+    "ci95_high": 0.961711694580626,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.028323742653010946,
+    "ci95_low": -0.0046630296039686,
+    "ci95_high": 0.07543136558904898,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.0026619270521709543,
+    "ci95_low": -0.05087546536364846,
+    "ci95_high": 0.05600756373256362,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.043556037026250875,
+    "ci95_low": -0.16340217861786077,
+    "ci95_high": 0.06015706825599387,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8625541125541125
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.838474025974026
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.875
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     1.0
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8511904761904763
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6851851851851852
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8460884353741497
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8535353535353536
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.6896825396825397
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8403846153846154
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.4058992704826038,
+    "ci95_low": 0.21994686447811448,
+    "ci95_high": 0.5710648148148144,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.18308080808080807,
+    "ci95_low": 0.030303030303030304,
+    "ci95_high": 0.393939393939394,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    7,
+    5,
+    4
+   ]
+  },
+  "learned": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "key": "R0C0.1",
+      "w": [
+       1.004,
+       -0.459,
+       1.985,
+       -1.034,
+       -0.256,
+       -0.017
+      ]
+     },
+     "tune_cr50": 0.7918624557260922
+    },
+    {
+     "fold": 1,
+     "params": {
+      "key": "R1C0.1",
+      "w": [
+       0.974,
+       0.249,
+       1.249,
+       -1.723,
+       0.349,
+       0.298
+      ]
+     },
+     "tune_cr50": 0.8385960444783975
+    }
+   ],
+   "cr20": {
+    "mean": 0.5828100986637572,
+    "ci95_low": 0.5067628347752926,
+    "ci95_high": 0.6640316923460282,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7851788793861965,
+    "ci95_low": 0.7141857863893698,
+    "ci95_high": 0.8486099092115295,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9374523398913643,
+    "ci95_low": 0.912054518310513,
+    "ci95_high": 0.9627510155462985,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.004629922922605849,
+    "ci95_low": -0.039609461994462,
+    "ci95_high": 0.02668856106324797,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.002984842618988961,
+    "ci95_low": -0.05254928032917163,
+    "ci95_high": 0.05390384884228918,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.08845883244970786,
+    "ci95_low": -0.20641519993211352,
+    "ci95_high": 0.019479073428026752,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8607503607503608
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8654626623376623
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.7904761904761904
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.8854166666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.8095238095238094
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8654761904761905
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.49999999999999994
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.5
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9141156462585034
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8636363636363636
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.6881868131868133
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7980769230769231
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.33663019079685746,
+    "ci95_low": 0.17613636363636365,
+    "ci95_high": 0.49461805555555555,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.11381172839506175,
+    "ci95_low": 0.020833333333333332,
+    "ci95_high": 0.22839506172839505,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    7,
+    4,
+    5
+   ]
+  },
+  "hybrid_lex": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.4
+     },
+     "tune_cr50": 0.8315702479338842
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.4
+     },
+     "tune_cr50": 0.856679717341482
+    }
+   ],
+   "cr20": {
+    "mean": 0.6206123370757518,
+    "ci95_low": 0.5544588390456152,
+    "ci95_high": 0.6902004635533964,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8454519058177595,
+    "ci95_low": 0.79253307480527,
+    "ci95_high": 0.8987204281333745,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9423139642651839,
+    "ci95_low": 0.9185240086880712,
+    "ci95_high": 0.9683346756119987,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.055643103508957174,
+    "ci95_low": 0.016583613183321553,
+    "ci95_high": 0.10245517189191014,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "diff_cr20": {
+    "mean_diff": 0.034817395793005544,
+    "ci95_low": -0.012987171807926525,
+    "ci95_high": 0.07993931123130342,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.04189283726643333,
+    "ci95_low": -0.1620478339285277,
+    "ci95_high": 0.06444262815782308,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8302308802308802
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.813474025974026
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.6904761904761905
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.9714285714285714
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.9464285714285715
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.8333333333333333
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     1.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6018518518518517
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.923469387755102
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8939393939393938
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7875000000000001
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7612637362637363
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8211538461538462
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.37166806958473625,
+    "ci95_low": 0.20698390151515153,
+    "ci95_high": 0.5259890572390573,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.14884960718294052,
+    "ci95_low": 0.04545454545454545,
+    "ci95_high": 0.26375210437710433,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    11,
+    2,
+    3
+   ]
+  },
+  "hybrid_lex_topic": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.2,
+      "a": 0.5,
+      "T": 0.1
+     },
+     "tune_cr50": 0.8361157024793389
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.3,
+      "a": 0.1,
+      "T": 0.02
+     },
+     "tune_cr50": 0.8621774467362703
+    }
+   ],
+   "cr20": {
+    "mean": 0.6167599338331046,
+    "ci95_low": 0.5565073683815451,
+    "ci95_high": 0.6794129549370378,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8282306221330612,
+    "ci95_low": 0.7740672034673644,
+    "ci95_high": 0.8810877844440895,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9396329731695585,
+    "ci95_low": 0.9158563294585734,
+    "ci95_high": 0.9659150822334873,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.03842181982425885,
+    "ci95_low": 0.006920022066332499,
+    "ci95_high": 0.06907744271574306,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "diff_cr20": {
+    "mean_diff": 0.0309649925503584,
+    "ci95_low": -0.026619991744308402,
+    "ci95_high": 0.09235851458936913,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.018311642136520968,
+    "ci95_low": -0.07315628106957416,
+    "ci95_high": 0.11211211926161899,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8302308802308802
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.7842126623376623
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.7904761904761904
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.8285714285714285
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.9321428571428572
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.8333333333333333
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6018518518518517
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9413265306122449
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.888167388167388
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.775
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7302808302808302
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8365384615384616
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.3460998877665544,
+    "ci95_low": 0.18551136363636367,
+    "ci95_high": 0.5092592592592593,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.12328142536475871,
+    "ci95_low": 0.015642536475869818,
+    "ci95_high": 0.24228395061728394,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    9,
+    3,
+    4
+   ]
+  },
+  "lex_prefilter": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "frac": 0.75,
+      "w": 0.4
+     },
+     "tune_cr50": 0.813388429752066
+    },
+    {
+     "fold": 1,
+     "params": {
+      "frac": 0.5,
+      "w": 0.4
+     },
+     "tune_cr50": 0.8615816781257957
+    }
+   ],
+   "cr20": {
+    "mean": 0.6124822557749388,
+    "ci95_low": 0.5365668040994852,
+    "ci95_high": 0.6883884772790847,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8291917432161335,
+    "ci95_low": 0.760754087154786,
+    "ci95_high": 0.8951784428869367,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9140522530766434,
+    "ci95_low": 0.8617327983735406,
+    "ci95_high": 0.9614816147912221,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.03726287262872628,
+    "ci95_low": 0.007584122335507067,
+    "ci95_high": 0.08135006157635469,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.8064722610387994,
+    "ci95_low": 0.7438577923556885,
+    "ci95_high": 0.8636379994528094,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.03938294090733116,
+    "ci95_low": -0.006149617558431488,
+    "ci95_high": 0.09386843211021784,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.02668731449219254,
+    "ci95_low": -0.01742898950747788,
+    "ci95_high": 0.06950617283950616,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.03745726946273877,
+    "ci95_low": -0.16196051945746978,
+    "ci95_high": 0.07466556642018711,
+    "n_units": 116,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8302308802308802
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.813474025974026
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.6904761904761905
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.9714285714285714
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.9464285714285715
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.8333333333333333
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     1.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.4907407407407407
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.923469387755102
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8939393939393938
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7875000000000001
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7612637362637363
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7442307692307693
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.37166806958473625,
+    "ci95_low": 0.20698390151515153,
+    "ci95_high": 0.5259890572390573,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.14884960718294052,
+    "ci95_low": 0.04545454545454545,
+    "ci95_high": 0.26375210437710433,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    9,
+    2,
+    5
+   ]
+  },
+  "hybrid_route": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.2,
+      "mu": 0.4,
+      "lam": 1
+     },
+     "tune_cr50": 0.8388911845730028
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.7,
+      "mu": 0.1,
+      "lam": 2
+     },
+     "tune_cr50": 0.8649255156608098
+    }
+   ],
+   "cr20": {
+    "mean": 0.6141324687056394,
+    "ci95_low": 0.5484122114593053,
+    "ci95_high": 0.6795998143550206,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.821981721981722,
+    "ci95_low": 0.762910367688168,
+    "ci95_high": 0.8829910767066279,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.947288506434848,
+    "ci95_low": 0.9242427631702328,
+    "ci95_high": 0.9701318664764065,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.03217291967291967,
+    "ci95_low": -0.009878769516635097,
+    "ci95_high": 0.08252990487080053,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.02833752742289327,
+    "ci95_low": -0.03235045770202021,
+    "ci95_high": 0.08726355927124534,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.01360262322787528,
+    "ci95_low": -0.18629934779501583,
+    "ci95_high": 0.10917813857417097,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8024531024531024
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.7047619047619047
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     1.0
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8571428571428571
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6071428571428571
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     1.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6018518518518517
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9591836734693878
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8535353535353536
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7193833943833943
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8307692307692308
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.30993967452300786,
+    "ci95_low": 0.1278409090909091,
+    "ci95_high": 0.49382716049382713,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.08712121212121211,
+    "ci95_low": 0.0,
+    "ci95_high": 0.178030303030303,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    9,
+    3,
+    4
+   ]
+  },
+  "hybrid_route_prune": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.3,
+      "mu": 0.1,
+      "lam": 1,
+      "frac": 0.5
+     },
+     "tune_cr50": 0.8011157024793388
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.5,
+      "mu": 0.1,
+      "lam": 2,
+      "frac": 0.5
+     },
+     "tune_cr50": 0.8515565317035906
+    }
+   ],
+   "cr20": {
+    "mean": 0.6163101690540714,
+    "ci95_low": 0.5446289482281663,
+    "ci95_high": 0.691731140010352,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8149934302373327,
+    "ci95_low": 0.7435102452997707,
+    "ci95_high": 0.8871038998605655,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.8832195356585602,
+    "ci95_low": 0.8211736590282583,
+    "ci95_high": 0.9381149799387605,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.09381210478771455,
+    "ci95_low": 0.04382512752807546,
+    "ci95_high": 0.1539220559077842,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.5020363583712462,
+    "ci95_low": 0.5013326184784472,
+    "ci95_high": 0.5028967471171817,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.025184627928530372,
+    "ci95_low": -0.020991302123545347,
+    "ci95_high": 0.08400784792967074,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.030515227771325325,
+    "ci95_low": -0.01303238224637681,
+    "ci95_high": 0.07740338892664327,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.0016737408777230617,
+    "ci95_low": -0.15828616345935553,
+    "ci95_high": 0.13803784036615668,
+    "n_units": 102,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8024531024531024
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8248376623376623
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.6904761904761905
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     1.0
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.9321428571428572
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     1.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.4907407407407407
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9591836734693878
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8939393939393938
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.6982295482295483
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7538461538461539
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.30993967452300786,
+    "ci95_low": 0.1278409090909091,
+    "ci95_high": 0.49382716049382713,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.08712121212121211,
+    "ci95_low": 0.0,
+    "ci95_high": 0.178030303030303,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    7,
+    3,
+    6
+   ]
+  },
+  "prf_hard": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.5935922265052795,
+      "m": 10,
+      "vote": 0.3
+     },
+     "tune_cr50": 0.7738911845730028
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.5935922265052795,
+      "m": 10,
+      "vote": 0.5
+     },
+     "tune_cr50": 0.824088574823869
+    }
+   ],
+   "cr20": {
+    "mean": 0.5851174345076784,
+    "ci95_low": 0.5227590752533385,
+    "ci95_high": 0.6488935037630564,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7802785403395159,
+    "ci95_low": 0.7236731926314002,
+    "ci95_high": 0.8308529597030573,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9180043759312051,
+    "ci95_low": 0.8930756763678842,
+    "ci95_high": 0.9430438407935938,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.02238675958188153,
+    "ci95_low": 0.0067201253261161085,
+    "ci95_high": 0.0441491213527851,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.8708385712507042,
+    "ci95_low": 0.8226034892839141,
+    "ci95_high": 0.9141410344139084,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.009530261969286358,
+    "ci95_low": -0.030711089445527723,
+    "ci95_high": 0.004065411161924118,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.0006775067750677519,
+    "ci95_low": -0.02679716117216117,
+    "ci95_high": 0.02290610315558772,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.021394378987616904,
+    "ci95_low": 0.011508501480974972,
+    "ci95_high": 0.03356762069084585,
+    "n_units": 117,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8726551226551227
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9270833333333334
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8404761904761905
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     0.5
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.5370370370370371
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8282312925170068
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8549783549783551
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.75
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7332722832722832
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7769230769230769
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.23796997755331087,
+    "ci95_low": 0.09081439393939393,
+    "ci95_high": 0.40046296296296297,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.015151515151515147,
+    "ci95_low": 0.0,
+    "ci95_high": 0.04545454545454544,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    2,
+    11,
+    3
+   ]
+  },
+  "prf_soft": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "m": 5,
+      "alpha": 0.3
+     },
+     "tune_cr50": 0.8101033057851238
+    },
+    {
+     "fold": 1,
+     "params": {
+      "m": 5,
+      "alpha": 0.8
+     },
+     "tune_cr50": 0.8213691537220948
+    }
+   ],
+   "cr20": {
+    "mean": 0.5797006065298749,
+    "ci95_low": 0.5127577614027313,
+    "ci95_high": 0.6518381504039985,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.8030766433205457,
+    "ci95_low": 0.7628551438590077,
+    "ci95_high": 0.8471810540991574,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9378908128908129,
+    "ci95_low": 0.9161783567001611,
+    "ci95_high": 0.9621979330644103,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.013267841011743452,
+    "ci95_low": -0.011486087769128957,
+    "ci95_high": 0.04189683920545159,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.00609433475287134,
+    "ci95_low": -0.029730494883903974,
+    "ci95_high": 0.010124836403906157,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.004231204727797855,
+    "ci95_low": -0.04260050687716781,
+    "ci95_high": 0.03482856112174062,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8282106782106782
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8455762987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9583333333333334
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8571428571428571
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.8333333333333333
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6851851851851852
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8579931972789115
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8448773448773448
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.75
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7398962148962149
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7352564102564103
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.3351921997755331,
+    "ci95_low": 0.1875,
+    "ci95_high": 0.48072828984287275,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.11237373737373736,
+    "ci95_low": 0.015151515151515147,
+    "ci95_high": 0.22503156565656407,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    6,
+    7,
+    3
+   ]
+  },
+  "prf_gate": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.6276344805955887,
+      "m": 10,
+      "alpha": 0.3,
+      "beta": 0.2
+     },
+     "tune_cr50": 0.822224517906336
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.6276344805955887,
+      "m": 10,
+      "alpha": 0.0,
+      "beta": 0.2
+     },
+     "tune_cr50": 0.8248180332739157
+    }
+   ],
+   "cr20": {
+    "mean": 0.5804458639824495,
+    "ci95_low": 0.5143169308005723,
+    "ci95_high": 0.6540472247849298,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7994519820739333,
+    "ci95_low": 0.7579103361394167,
+    "ci95_high": 0.8390243879683535,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9311738171494268,
+    "ci95_low": 0.9050667422905024,
+    "ci95_high": 0.95665937295673,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.009643179765130983,
+    "ci95_low": -0.003331563210800498,
+    "ci95_high": 0.02313931809098174,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.005349077300296813,
+    "ci95_low": -0.01953586677545589,
+    "ci95_high": 0.009004982864357865,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.01901475470242801,
+    "ci95_low": -0.09470393606216841,
+    "ci95_high": 0.03994690717725176,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8726551226551227
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8277191558441559
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.7904761904761904
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.8854166666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8428571428571429
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6904761904761905
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6574074074074073
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8282312925170068
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8535353535353536
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7527167277167278
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8211538461538462
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.4362023007856341,
+    "ci95_low": 0.23944830246913582,
+    "ci95_high": 0.5939955106621773,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.21338383838383837,
+    "ci95_low": 0.041666666666666664,
+    "ci95_high": 0.43560606060606055,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "n_q_win_tie_loss": [
+    6,
+    8,
+    2
+   ]
+  },
+  "centroid_soft": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "m": 10,
+      "alpha": 0.5
+     },
+     "tune_cr50": 0.7866184573002755
+    },
+    {
+     "fold": 1,
+     "params": {
+      "m": 5,
+      "alpha": 0.8
+     },
+     "tune_cr50": 0.8232715813598167
+    }
+   ],
+   "cr20": {
+    "mean": 0.5815949858632786,
+    "ci95_low": 0.5134711114696778,
+    "ci95_high": 0.6543488959689481,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.7933318375391546,
+    "ci95_low": 0.7347876728400267,
+    "ci95_high": 0.8448821933920075,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.9352227266861413,
+    "ci95_low": 0.9177514420862976,
+    "ci95_high": 0.9556947728912502,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.003523035230352303,
+    "ci95_low": -0.01464031649245064,
+    "ci95_high": 0.027028858126419093,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.004199955419467615,
+    "ci95_low": -0.02813104693472991,
+    "ci95_high": 0.010889857017055164,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.010707110482298934,
+    "ci95_low": 0.00032564082079409494,
+    "ci95_high": 0.01920841702924796,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8726551226551227
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.819047619047619
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.8854166666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8404761904761905
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.8333333333333333
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     0.5
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.5
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.8282312925170068
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8448773448773448
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.75
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.740964590964591
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.7923076923076924
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.22899130190796857,
+    "ci95_low": 0.07196969696969698,
+    "ci95_high": 0.41898148148148145,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.006172839506172849,
+    "ci95_low": 0.0,
+    "ci95_high": 0.018518518518518545,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    2,
+    13,
+    1
+   ]
+  },
+  "AUTO": {
+   "frozen": [
+    {
+     "fold": 0,
+     "picked": "hybrid_route",
+     "params": {
+      "w": 0.2,
+      "mu": 0.4,
+      "lam": 1
+     }
+    },
+    {
+     "fold": 1,
+     "picked": "hybrid_route",
+     "params": {
+      "w": 0.7,
+      "mu": 0.1,
+      "lam": 2
+     }
+    }
+   ],
+   "cr20": {
+    "mean": 0.6141324687056394,
+    "ci95_low": 0.5484122114593053,
+    "ci95_high": 0.6795998143550206,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.821981721981722,
+    "ci95_low": 0.762910367688168,
+    "ci95_high": 0.8829910767066279,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.947288506434848,
+    "ci95_low": 0.9242427631702328,
+    "ci95_high": 0.9701318664764065,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.03217291967291967,
+    "ci95_low": -0.009878769516635097,
+    "ci95_high": 0.08252990487080053,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.02833752742289327,
+    "ci95_low": -0.03235045770202021,
+    "ci95_high": 0.08726355927124534,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.01360262322787528,
+    "ci95_low": -0.18629934779501583,
+    "ci95_high": 0.10917813857417097,
+    "n_units": 123,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.8726551226551227,
+     0.8024531024531024
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.8612012987012987,
+     0.8612012987012987
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.819047619047619,
+     0.7047619047619047
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.8854166666666666,
+     0.9791666666666666
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.6666666666666666,
+     1.0
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.8404761904761905,
+     0.8571428571428571
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.6904761904761905,
+     0.6071428571428571
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     1.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     1.0,
+     1.0
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.5,
+     1.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.5740740740740741,
+     0.6018518518518517
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.8282312925170068,
+     0.9591836734693878
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.8448773448773448,
+     0.8535353535353536
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.75,
+     0.7625
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.7332722832722832,
+     0.7193833943833943
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.7923076923076924,
+     0.8307692307692308
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.30993967452300786,
+    "ci95_low": 0.1278409090909091,
+    "ci95_high": 0.49382716049382713,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.08712121212121211,
+    "ci95_low": 0.0,
+    "ci95_high": 0.178030303030303,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "unit",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    9,
+    3,
+    4
+   ]
+  }
+ },
+ "G": {
+  "A": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {},
+     "tune_cr50": 0.08928728070175439
+    },
+    {
+     "fold": 1,
+     "params": {},
+     "tune_cr50": 0.11655719280719282
+    }
+   ],
+   "cr20": {
+    "mean": 0.1015625,
+    "ci95_low": 0.059375000000000004,
+    "ci95_high": 0.146875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1029222367544736,
+    "ci95_low": 0.060745614035087714,
+    "ci95_high": 0.14694506151742992,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.15206557583425723,
+    "ci95_low": 0.09526871728794704,
+    "ci95_high": 0.21426834528821107,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.20454545454545456
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.12
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    0,
+    16,
+    0
+   ]
+  },
+  "B_leaf": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.5543901920318604,
+      "lam": 1
+     },
+     "tune_cr50": 0.08928728070175439
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.6276344805955887,
+      "lam": 2
+     },
+     "tune_cr50": 0.11672253672253674
+    }
+   ],
+   "cr20": {
+    "mean": 0.09531250000000001,
+    "ci95_low": 0.0577734375,
+    "ci95_high": 0.1359375,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.0998642010401879,
+    "ci95_low": 0.05843550993962179,
+    "ci95_high": 0.144200462435043,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.1485665196590944,
+    "ci95_low": 0.0925619134126537,
+    "ci95_high": 0.2099591556466521,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.3332107179795811,
+    "ci95_low": 0.22724602946196729,
+    "ci95_high": 0.4506660896286808,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.26857868620037806,
+    "ci95_low": 0.21252252185727788,
+    "ci95_high": 0.3224509688090737,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.0030580357142857137,
+    "ci95_low": -0.015892857142857143,
+    "ci95_high": 0.009218750000000001,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.00625,
+    "ci95_low": -0.018750000000000003,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.13802832070317825,
+    "ci95_low": 0.07283703245281621,
+    "ci95_high": 0.20746226548950242,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.09523809523809523
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.20454545454545456
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    1,
+    13,
+    2
+   ]
+  },
+  "soft_route": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "T": 0.01,
+      "alpha": 1.2
+     },
+     "tune_cr50": 0.10131109022556392
+    },
+    {
+     "fold": 1,
+     "params": {
+      "T": 0.02,
+      "alpha": 0.5
+     },
+     "tune_cr50": 0.13546379546379544
+    }
+   ],
+   "cr20": {
+    "mean": 0.0875,
+    "ci95_low": 0.053125000000000006,
+    "ci95_high": 0.1234375,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.10175808262156946,
+    "ci95_low": 0.061773832861826285,
+    "ci95_high": 0.14623440368567833,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.1525071192672715,
+    "ci95_low": 0.09510792029590844,
+    "ci95_high": 0.2160214836049223,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.0011641541329041327,
+    "ci95_low": -0.027329579274891776,
+    "ci95_high": 0.024323388706201206,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.014062499999999997,
+    "ci95_low": -0.046875,
+    "ci95_high": 0.01878906249999979,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.157413989745677,
+    "ci95_low": -0.37715302123037137,
+    "ci95_high": 0.02608300560076555,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.14285714285714285
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.13636363636363635
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.3076923076923077
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.03571428571428571
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.125
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.14
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.037037037037037035
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.1
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.09104938271604938,
+    "ci95_low": 0.0,
+    "ci95_high": 0.1979938271604913,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.037037037037037035,
+    "ci95_low": 0.0,
+    "ci95_high": 0.1111111111111111,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    5,
+    5
+   ]
+  },
+  "soft_route_cal": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "mix": 0.5,
+      "T": 0.02,
+      "alpha": 1.2
+     },
+     "tune_cr50": 0.10480733082706767
+    },
+    {
+     "fold": 1,
+     "params": {
+      "mix": 0.5,
+      "T": 0.02,
+      "alpha": 0.8
+     },
+     "tune_cr50": 0.12830470455470455
+    }
+   ],
+   "cr20": {
+    "mean": 0.0796875,
+    "ci95_low": 0.04375,
+    "ci95_high": 0.1171875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.09294806314543155,
+    "ci95_low": 0.04975526509613681,
+    "ci95_high": 0.1411103727686787,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.17872475803167345,
+    "ci95_low": 0.12176049286659608,
+    "ci95_high": 0.2389722184110753,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.009974173609042031,
+    "ci95_low": -0.03403042862047796,
+    "ci95_high": 0.013109035822851606,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.021875,
+    "ci95_low": -0.04999999999999999,
+    "ci95_high": 0.001562500000000004,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.08645183454472198,
+    "ci95_low": -0.3543533063826423,
+    "ci95_high": 0.09444074053370735,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.14285714285714285
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.02631578947368421
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.34615384615384615
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.03571428571428571
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.125
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.06
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.037037037037037035
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.1
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.09722222222222221,
+    "ci95_low": 0.0,
+    "ci95_high": 0.2222222222222222,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.043209876543209874,
+    "ci95_low": 0.0,
+    "ci95_high": 0.12962962962962962,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    3,
+    6,
+    7
+   ]
+  },
+  "soft_route_2lvl": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.3,
+      "gamma": 0.0
+     },
+     "tune_cr50": 0.09858787593984962
+    },
+    {
+     "fold": 1,
+     "params": {
+      "T": 0.05,
+      "alpha": 0.8,
+      "gamma": 0.0
+     },
+     "tune_cr50": 0.1251371313871314
+    }
+   ],
+   "cr20": {
+    "mean": 0.1015625,
+    "ci95_low": 0.0624609375,
+    "ci95_high": 0.1421875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.09846664026762711,
+    "ci95_low": 0.057762299035942134,
+    "ci95_high": 0.14177029357703697,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.17477861185832672,
+    "ci95_low": 0.11720755793247312,
+    "ci95_high": 0.23358298813855038,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": -0.004455596486846489,
+    "ci95_low": -0.02010475852272727,
+    "ci95_high": 0.01148525172743921,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 8.673617379884035e-19,
+    "ci95_low": -0.025,
+    "ci95_high": 0.025,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.14754678738693822,
+    "ci95_low": -0.3877494435448935,
+    "ci95_high": 0.03605261994061613,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.09523809523809523
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.18181818181818182
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.07142857142857142
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.21428571428571427
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.06
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.08
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.06018518518518518,
+    "ci95_low": 0.0,
+    "ci95_high": 0.14351851851851852,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.006172839506172839,
+    "ci95_low": 0.0,
+    "ci95_high": 0.018518518518518517,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    4,
+    6,
+    6
+   ]
+  },
+  "learned": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "key": "G0C0.01",
+      "w": [
+       0.782,
+       -0.058,
+       0.901,
+       -0.091,
+       0.211,
+       -0.18
+      ]
+     },
+     "tune_cr50": 0.08436168546365916
+    },
+    {
+     "fold": 1,
+     "params": {
+      "key": "G1C0.1",
+      "w": [
+       1.111,
+       0.677,
+       -0.034,
+       -0.668,
+       0.597,
+       -0.178
+      ]
+     },
+     "tune_cr50": 0.12565360565360567
+    }
+   ],
+   "cr20": {
+    "mean": 0.09453125000000001,
+    "ci95_low": 0.05390625,
+    "ci95_high": 0.13828125000000002,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.11159614964713649,
+    "ci95_low": 0.07152001874678683,
+    "ci95_high": 0.15550692363192362,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.176705839201863,
+    "ci95_low": 0.12043349003074014,
+    "ci95_high": 0.23329771150658252,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.00867391289266289,
+    "ci95_low": -0.015148894074675326,
+    "ci95_high": 0.030835703792735026,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.007031249999999996,
+    "ci95_low": -0.03515625,
+    "ci95_high": 0.023437500000000007,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.06409179541133334,
+    "ci95_low": -0.2070631745305344,
+    "ci95_high": 0.06349404831253422,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.11363636363636363
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.07142857142857142
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.12
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.1111111111111111
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.1
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.06
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.06635802469135803,
+    "ci95_low": 0.0,
+    "ci95_high": 0.14969135802469136,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.012345679012345678,
+    "ci95_low": 0.0,
+    "ci95_high": 0.037037037037037035,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    7,
+    3
+   ]
+  },
+  "hybrid_lex": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.5
+     },
+     "tune_cr50": 0.2372329260651629
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.2
+     },
+     "tune_cr50": 0.145372520997521
+    }
+   ],
+   "cr20": {
+    "mean": 0.08671875000000001,
+    "ci95_low": 0.05078125000000001,
+    "ci95_high": 0.12658203124999992,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1457606367803736,
+    "ci95_low": 0.08532691496795115,
+    "ci95_high": 0.21573560554029295,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.22193287339220633,
+    "ci95_low": 0.14606092622523176,
+    "ci95_high": 0.31437951594874103,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.042838400025900024,
+    "ci95_low": -0.003628297050172051,
+    "ci95_high": 0.110869285517723,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.014843749999999996,
+    "ci95_low": -0.03749999999999999,
+    "ci95_high": 0.006250000000000003,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.04454139830211173,
+    "ci95_low": -0.1029932892324649,
+    "ci95_high": 0.19483795260396783,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.14285714285714285
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.5
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.21428571428571427
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.058256172839506175,
+    "ci95_low": 0.006172839506172839,
+    "ci95_high": 0.13734567901234565,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.004243827160493828,
+    "ci95_low": -0.018518518518518517,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    7,
+    3
+   ]
+  },
+  "hybrid_lex_topic": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.5,
+      "a": 0.0,
+      "T": 0.02
+     },
+     "tune_cr50": 0.2372329260651629
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.2,
+      "a": 0.1,
+      "T": 0.02
+     },
+     "tune_cr50": 0.15284305971805973
+    }
+   ],
+   "cr20": {
+    "mean": 0.08984375,
+    "ci95_low": 0.051562500000000004,
+    "ci95_high": 0.1328125,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1457606367803736,
+    "ci95_low": 0.08532691496795115,
+    "ci95_high": 0.21573560554029295,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.22085528718530978,
+    "ci95_low": 0.14539616067248262,
+    "ci95_high": 0.3125044086451276,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.042838400025900024,
+    "ci95_low": -0.003628297050172051,
+    "ci95_high": 0.110869285517723,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.011718749999999997,
+    "ci95_low": -0.03361328125,
+    "ci95_high": 0.009375000000000001,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.0436578140757471,
+    "ci95_low": -0.10953522983467116,
+    "ci95_high": 0.19711715759030435,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.14285714285714285
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.5
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.21428571428571427
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.058256172839506175,
+    "ci95_low": 0.006172839506172839,
+    "ci95_high": 0.13734567901234565,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.004243827160493828,
+    "ci95_low": -0.018518518518518517,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    7,
+    3
+   ]
+  },
+  "lex_prefilter": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "frac": 0.1,
+      "w": 0.5
+     },
+     "tune_cr50": 0.2372329260651629
+    },
+    {
+     "fold": 1,
+     "params": {
+      "frac": 0.1,
+      "w": 0.2
+     },
+     "tune_cr50": 0.145372520997521
+    }
+   ],
+   "cr20": {
+    "mean": 0.08671875000000001,
+    "ci95_low": 0.05078125000000001,
+    "ci95_high": 0.12658203124999992,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1457606367803736,
+    "ci95_low": 0.08532691496795115,
+    "ci95_high": 0.21573560554029295,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.22193287339220633,
+    "ci95_low": 0.14606092622523176,
+    "ci95_high": 0.31437951594874103,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.31240815065041805,
+    "ci95_low": 0.22117645687128829,
+    "ci95_high": 0.4116676118757245,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.16035562381852553,
+    "ci95_low": 0.157054879489603,
+    "ci95_high": 0.1636194470699433,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.042838400025900024,
+    "ci95_low": -0.003628297050172051,
+    "ci95_high": 0.110869285517723,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": -0.014843749999999996,
+    "ci95_low": -0.03749999999999999,
+    "ci95_high": 0.006250000000000003,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.20772361174164677,
+    "ci95_low": -0.21785254815239102,
+    "ci95_high": 0.6656258304835614,
+    "n_units": 4,
+    "n_questions": 4,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.14285714285714285
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.5
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.21428571428571427
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.08
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.058256172839506175,
+    "ci95_low": 0.006172839506172839,
+    "ci95_high": 0.13734567901234565,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.004243827160493828,
+    "ci95_low": -0.018518518518518517,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    7,
+    3
+   ]
+  },
+  "hybrid_route": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.4,
+      "mu": 0.2,
+      "lam": 1
+     },
+     "tune_cr50": 0.24397478070175438
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.2,
+      "mu": 0.2,
+      "lam": 2
+     },
+     "tune_cr50": 0.1588977457727458
+    }
+   ],
+   "cr20": {
+    "mean": 0.08984375,
+    "ci95_low": 0.05,
+    "ci95_high": 0.13515625,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1326356367803736,
+    "ci95_low": 0.08517589368781803,
+    "ci95_high": 0.18378146259807443,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.21789481919232362,
+    "ci95_low": 0.15209718099053696,
+    "ci95_high": 0.2836123495509945,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.029713400025900023,
+    "ci95_low": 0.0004900203962703957,
+    "ci95_high": 0.06796790824915822,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "diff_cr20": {
+    "mean_diff": -0.011718749999999997,
+    "ci95_low": -0.036718749999999994,
+    "ci95_high": 0.0125,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.06080335590076852,
+    "ci95_low": -0.08080582137820172,
+    "ci95_high": 0.20471483494719658,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.25
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.1
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.1
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.06442901234567901,
+    "ci95_low": 0.010416666666666666,
+    "ci95_high": 0.14583333333333334,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.010416666666666666,
+    "ci95_low": 0.0,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    8,
+    2
+   ]
+  },
+  "hybrid_route_prune": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "w": 0.4,
+      "mu": 0.2,
+      "lam": 1,
+      "frac": 0.1
+     },
+     "tune_cr50": 0.24397478070175438
+    },
+    {
+     "fold": 1,
+     "params": {
+      "w": 0.4,
+      "mu": 0.1,
+      "lam": 1,
+      "frac": 0.1
+     },
+     "tune_cr50": 0.15446893384393384
+    }
+   ],
+   "cr20": {
+    "mean": 0.14817708333333335,
+    "ci95_low": 0.08750000000000001,
+    "ci95_high": 0.2141015624999998,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.19089417374779216,
+    "ci95_low": 0.09711624901962072,
+    "ci95_high": 0.31792178390718684,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.2503763462859197,
+    "ci95_low": 0.1510024809134256,
+    "ci95_high": 0.36726806425365166,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.3926712991828596,
+    "ci95_low": 0.2809729607711296,
+    "ci95_high": 0.5078316571646989,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.10007088846880907,
+    "ci95_low": 0.10007088846880907,
+    "ci95_high": 0.10007088846880907,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.08797193699331857,
+    "ci95_low": -0.005469074647939779,
+    "ci95_high": 0.22260083384877788,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.046614583333333334,
+    "ci95_low": -0.016406249999999997,
+    "ci95_high": 0.12581380208333318,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.48383563568191656,
+    "ci95_low": 0.1573664305493389,
+    "ci95_high": 0.8119390259562,
+    "n_units": 4,
+    "n_questions": 4,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.02631578947368421
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.0625
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     1.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.3333333333333333
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.06666666666666667
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.21428571428571427
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.1
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.04
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.06442901234567901,
+    "ci95_low": 0.010416666666666666,
+    "ci95_high": 0.14583333333333334,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.010416666666666666,
+    "ci95_low": 0.0,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    7,
+    4,
+    5
+   ]
+  },
+  "prf_hard": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.5543901920318604,
+      "m": 5,
+      "vote": 0.2
+     },
+     "tune_cr50": 0.08928728070175439
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.5543901920318604,
+      "m": 5,
+      "vote": 0.2
+     },
+     "tune_cr50": 0.11655719280719282
+    }
+   ],
+   "cr20": {
+    "mean": 0.1015625,
+    "ci95_low": 0.059375000000000004,
+    "ci95_high": 0.146875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1029222367544736,
+    "ci95_low": 0.060745614035087714,
+    "ci95_high": 0.14694506151742992,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.15206557583425723,
+    "ci95_low": 0.09526871728794704,
+    "ci95_high": 0.21426834528821107,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 0.9990178993383743,
+    "ci95_low": 0.998249940926276,
+    "ci95_high": 0.9996160207939508,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.000245241536447182,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0005545497913554566,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.20454545454545456
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.12
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    0,
+    16,
+    0
+   ]
+  },
+  "prf_soft": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "m": 5,
+      "alpha": 0.3
+     },
+     "tune_cr50": 0.09412359022556391
+    },
+    {
+     "fold": 1,
+     "params": {
+      "m": 20,
+      "alpha": 0.5
+     },
+     "tune_cr50": 0.11905719280719282
+    }
+   ],
+   "cr20": {
+    "mean": 0.1015625,
+    "ci95_low": 0.059375,
+    "ci95_high": 0.15,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1039199369709238,
+    "ci95_low": 0.06175330015379358,
+    "ci95_high": 0.14849831952586884,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.15133115515528892,
+    "ci95_low": 0.09690345633283597,
+    "ci95_high": 0.21079886437041842,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.000997700216450216,
+    "ci95_low": -0.00588474025974026,
+    "ci95_high": 0.011228354978354978,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.0,
+    "ci95_low": -0.009374999999999998,
+    "ci95_high": 0.009374999999999998,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.003891154216752485,
+    "ci95_low": -0.1304427178388486,
+    "ci95_high": 0.09092769114984871,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.14285714285714285
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.18181818181818182
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.12
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    1,
+    13,
+    2
+   ]
+  },
+  "prf_gate": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "tau": 0.6276344805955887,
+      "m": 20,
+      "alpha": 0.3,
+      "beta": 0.1
+     },
+     "tune_cr50": 0.09709978070175439
+    },
+    {
+     "fold": 1,
+     "params": {
+      "tau": 0.6276344805955887,
+      "m": 20,
+      "alpha": 0.3,
+      "beta": 0.2
+     },
+     "tune_cr50": 0.1193981018981019
+    }
+   ],
+   "cr20": {
+    "mean": 0.1046875,
+    "ci95_low": 0.06093749999999999,
+    "ci95_high": 0.1546875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1068284867544736,
+    "ci95_low": 0.06354721984430042,
+    "ci95_high": 0.15257026437104562,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.15845315445060942,
+    "ci95_low": 0.09914238615948964,
+    "ci95_high": 0.222527198151425,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.00390625,
+    "ci95_low": 0.0,
+    "ci95_high": 0.01171875,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 0.003125000000000001,
+    "ci95_low": -0.006249999999999999,
+    "ci95_high": 0.012500000000000002,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": -0.03690276591154479,
+    "ci95_low": -0.20123286323830591,
+    "ci95_high": 0.07234518690816598,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.20454545454545456
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.1875
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.12
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    1,
+    15,
+    0
+   ]
+  },
+  "centroid_soft": {
+   "frozen": [
+    {
+     "fold": 0,
+     "params": {
+      "m": 5,
+      "alpha": 0.8
+     },
+     "tune_cr50": 0.09226347117794487
+    },
+    {
+     "fold": 1,
+     "params": {
+      "m": 5,
+      "alpha": 0.1
+     },
+     "tune_cr50": 0.11655719280719282
+    }
+   ],
+   "cr20": {
+    "mean": 0.1015625,
+    "ci95_low": 0.0609375,
+    "ci95_high": 0.14375000000000002,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1029222367544736,
+    "ci95_low": 0.060745614035087714,
+    "ci95_high": 0.14694506151742992,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.1532448211172761,
+    "ci95_low": 0.09611164770989367,
+    "ci95_high": 0.21514865733107144,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "diff_cr20": {
+    "mean_diff": 2.6020852139652106e-18,
+    "ci95_low": -0.012499999999999997,
+    "ci95_high": 0.012500000000000004,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.015470815149840009,
+    "ci95_low": 0.001662197982388554,
+    "ci95_high": 0.03135001046514857,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.20454545454545456
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.23076923076923078
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.0
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.08
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.0
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.12
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.05401234567901234,
+    "ci95_low": 0.0,
+    "ci95_high": 0.13734567901234568,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    0,
+    16,
+    0
+   ]
+  },
+  "AUTO": {
+   "frozen": [
+    {
+     "fold": 0,
+     "picked": "hybrid_route",
+     "params": {
+      "w": 0.4,
+      "mu": 0.2,
+      "lam": 1
+     }
+    },
+    {
+     "fold": 1,
+     "picked": "hybrid_route",
+     "params": {
+      "w": 0.2,
+      "mu": 0.2,
+      "lam": 2
+     }
+    }
+   ],
+   "cr20": {
+    "mean": 0.08984375,
+    "ci95_low": 0.05,
+    "ci95_high": 0.13515625,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr50": {
+    "mean": 0.1326356367803736,
+    "ci95_low": 0.08517589368781803,
+    "ci95_high": 0.18378146259807443,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "cr100": {
+    "mean": 0.21789481919232362,
+    "ci95_low": 0.15209718099053696,
+    "ci95_high": 0.2836123495509945,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "miss": {
+    "mean": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "sel": {
+    "mean": 1.0,
+    "ci95_low": 1.0,
+    "ci95_high": 1.0,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "diff_cr50": {
+    "mean_diff": 0.029713400025900023,
+    "ci95_low": 0.0004900203962703957,
+    "ci95_high": 0.06796790824915822,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": true,
+    "ci_excludes_0": true
+   },
+   "diff_cr20": {
+    "mean_diff": -0.011718749999999997,
+    "ci95_low": -0.036718749999999994,
+    "ci95_high": 0.0125,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "tok_saving80": {
+    "mean": 0.06080335590076852,
+    "ci95_low": -0.08080582137820172,
+    "ci95_high": 0.20471483494719658,
+    "n_units": 16,
+    "n_questions": 16,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "per_question_cr50": {
+    "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?": [
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?": [
+     0.20454545454545456,
+     0.1590909090909091
+    ],
+    "Does the company encourage downstream partners to carry out climate-related risk assessments?": [
+     0.0,
+     0.0
+    ],
+    "Does the company have a specific process in place to identify risks arising from climate change?": [
+     0.05263157894736842,
+     0.05263157894736842
+    ],
+    "Does the company have a strategy on waste management?": [
+     0.23076923076923078,
+     0.2692307692307692
+    ],
+    "Does the company have any engagements with industry peers in relation to climate change?": [
+     0.10714285714285714,
+     0.10714285714285714
+    ],
+    "Does the company identify any impacts of its business activities on the environment?": [
+     0.125,
+     0.125
+    ],
+    "Does the company provide definitions for climate change adaptation?": [
+     0.0,
+     0.25
+    ],
+    "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?": [
+     0.25,
+     0.375
+    ],
+    "Does the company report a plan to engage with downstream partners on water consumption or water pollution?": [
+     0.0,
+     0.0
+    ],
+    "Does the company report how adjustments to its business operations will allow it to adapt to climate change?": [
+     0.0,
+     0.03333333333333333
+    ],
+    "Does the company report short-term actions taken or planned to reduce its waste generation?": [
+     0.25,
+     0.25
+    ],
+    "Does the company report the climate change scenarios used to test the resilience of its business strategy?": [
+     0.08,
+     0.1
+    ],
+    "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?": [
+     0.0,
+     0.07407407407407407
+    ],
+    "Does the company seek to adjust its business model to better provide climate change adaptation products and services?": [
+     0.06,
+     0.06
+    ],
+    "Has the company identified any synergies between its climate change adaptation goals and other business goals?": [
+     0.12,
+     0.1
+    ]
+   },
+   "extra_cr50": {
+    "mean": 0.06442901234567901,
+    "ci95_low": 0.010416666666666666,
+    "ci95_high": 0.14583333333333334,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "seed": 42
+   },
+   "extra_diff_cr50": {
+    "mean_diff": 0.010416666666666666,
+    "ci95_low": 0.0,
+    "ci95_high": 0.03125,
+    "n_units": 6,
+    "n_questions": 6,
+    "n_boot": 2000,
+    "average": "question",
+    "ci_entirely_above_0": false,
+    "ci_excludes_0": false
+   },
+   "n_q_win_tie_loss": [
+    6,
+    8,
+    2
+   ]
+  }
+ }
+}
