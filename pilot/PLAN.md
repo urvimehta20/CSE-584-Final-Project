@@ -96,7 +96,7 @@ Never cut: foundation, RQ1 sweep / labels / noise / k-means / 2x2, RQ2 instrumen
 | Phase | Scope | Status |
 |---|---|---|
 | 1 | Pre-registration v2, unified loader, embedding cache, checks | **Done 2026-11-28.** Full local run (Windows, RTX 3050, 8 GB RAM): 0 FAIL. ClimRetrieve A 0.790 / 0.103 / 0.238, B_leaf − A −0.028; SciFact 5,183 docs / 300 queries; CQADupStack 457,199 docs / 13,145 queries, 12 forums. Sanity dense Recall@10: SciFact 0.830, CQADupStack 0.489 (2,000-query sample) |
-| 2 | Baselines: BM25 index, dense, hybrid, RRF, equal tuning, BEIR sanity check | Not started |
+| 2 | Baselines: BM25 index, dense, hybrid, RRF, equal tuning, BEIR sanity check | Bundle delivered 2026-11-28. Protocol: results/phase2_protocol.md. ClimRetrieve computed in the sandbox during development (dense 0.790 / 0.238 / 0.103 reproduced; best = hybrid in all three settings); four bug fixes made after that run are listed in the protocol. SciFact / CQADupStack tested on fake data only; first real run is local |
 | 3 | RQ1 matched-selectivity sweep, references, taxonomy vs k-means (incl. current B_leaf / B_pillar / D_matched on the best Phase 2 ranker) | Not started |
 | 4 | RQ1 labels: human vs automatic, label noise, cross-model 2×2, failure attribution | Not started |
 | 5 | RQ2: cost instrumentation, arXiv, ANN, updates, break-even | Not started |
@@ -110,3 +110,6 @@ Never cut: foundation, RQ1 sweep / labels / noise / k-means / 2x2, RQ2 instrumen
 - 2026-11-28: CQADupStack applies BEIR's ignore-identical-ids rule as a safeguard (Phase 1 full run: 0 query ids occur as doc ids, so it has no effect). Phase 2+ rankers still call `RetrievalDataset.mask_excluded`.
 - 2026-11-28: Embedding is resumable (10,000-text shards) for long CPU runs.
 - 2026-11-28: 8 GB RAM support: CQADupStack texts are disk-backed (LazyTexts, one-time streaming store in data/beir_raw/cqadupstack_prepared/); embeddings are assembled on disk and memory-mapped. Phase 2 BM25 on CQADupStack must also be memory-aware.
+- 2026-11-28: Phase 2 BM25 uses standard English stopwords + Snowball stemming (no dataset-specific stoplist); the filter-v2 BM25 with its ClimRetrieve stoplist is kept as a legacy row.
+- 2026-11-28: Phase 2 observation recorded, not acted on: ClimRetrieve R, RRF chose k = 200 (grid edge) in both folds.
+- 2026-11-28: Phase 2 review fixes: BM25 returns only documents with a query term; RRF gives non-matching documents no BM25 rank; exact tie-breaking by doc index; duplicate comparisons removed before Holm; fold choices saved with the runs; exact BM25 vocabulary instead of hashing.
