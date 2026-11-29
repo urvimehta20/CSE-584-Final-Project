@@ -1,0 +1,112 @@
+# Baseline Evaluation Plan (final)
+
+Project: When is hierarchy-guided vector retrieval worthwhile? (CSE 584)
+Code base: `pilot/` on branch `filter-v2-hybrid` (harness: `src/fv2.py`, `src/run_followup.py`, `src/followup_common.py`).
+Keep the existing protocol: 2-fold swap cross-fit over questions (seed 42), tune on one fold / score on the other,
+paired cluster bootstrap (2,000 resamples, resample questions for ClimRetrieve).
+
+## Findings that motivated this plan (reproduced 2026-11-28 with the existing harness)
+
+Capped Recall@50, pooled held-out, same folds and tuning rule:
+
+| method | R (per-report) | G (whole corpus) |
+|---|---|---|
+| A: dense cosine (bge-small) | 0.790 | 0.103 |
+| BM25 alone (untuned, k1=1.2, b=0.75) | 0.749 | 0.158 |
+| RRF dense + BM25 (k tuned) | 0.817 | 0.153 |
+| hybrid_lex (z(cos) + w*z(BM25)) | 0.845 | 0.146 |
+
+- In G, plain BM25 beats both A and hybrid_lex. hybrid_lex is standard score fusion, not a filter.
+- Restricting G to reports annotated for each question: A 0.103 -> 0.238, BM25 0.158 -> 0.265.
+  About half of A's corpus-wide loss is unjudged / other-company text.
+- From REPORT.md: B_pillar miss rate 0.018 at selectivity 0.69 (random pruning would lose ~0.31),
+  yet zero change in Recall@50: the filter removes gold the ranker already ranks low.
+
+## Structure
+
+Shared foundation -> RQ1 (reliability) -> viability check -> RQ2 (cost).
+Viability is judged per dataset x workload x selectivity. Configurations that fail are reported as RQ1 findings.
+
+## Datasets
+
+| Dataset | RQ1 | RQ2 | Topic structure | Quality measure |
+|---|---|---|---|---|
+| ClimRetrieve | Primary domain experiment | Lifecycle costs, token savings | ESG taxonomy (3 pillars -> 14 leaves) | Capped Recall@50 (graded 0-3, gold >= 2) |
+| SciFact (BEIR) | Cross-domain validation | Token savings, latency | Generated taxonomy + k-means (document the rule before building) | nDCG@10 |
+| CQADupStack (BEIR, 12 forums merged into one corpus) | Label accuracy, controlled corruption | Optional | Forum = reference metadata | nDCG@10 |
+| arXiv (Iff et al. 2025, FANNS) | Not applicable (no relevance judgments) | ANN efficiency, scalability | arXiv categories | Neighbor retention vs exact unfiltered top-k (proxy) |
+
+Notes:
+- ClimRetrieve G: main universe = chunks of reports annotated for the question; full 8,464-chunk G is secondary.
+- CQADupStack: duplicates always share the query's forum, so the true-forum filter is oracle-like by construction.
+  Route queries with a predicted forum (same router as automatic labels). State this bias in the report.
+- arXiv: check whether the release includes text and queries or only stella embeddings; if only embeddings, use them as-is.
+
+## Quality requirements (pre-register before new results)
+
+- Evidence quality (ClimRetrieve, SciFact, CQADupStack): configuration keeps >= 98% of the primary metric of the
+  unfiltered configuration using the same ranker. 98% is a design choice; report break-even at 95 / 98 / 100%.
+- arXiv: neighbor retention at 0.90 and 0.95 (separate, named proxy measure; not evidence recall).
+- Primary contrast: best filtered vs unfiltered, same ranker, matched selectivity. Holm correction on secondary comparisons.
+- Write the expected direction for each conditional-analysis factor.
+
+## Checklist (18 items)
+
+### Shared foundation
+- [ ] Pre-registration addendum and quality requirements (commit before running)
+- [ ] Standard BEIR-format loader (convert ClimRetrieve) + embedding cache keyed by dataset and model
+- [ ] Baselines: dense, BM25 (real index: bm25s or Pyserini; tune k1, b), hybrid score fusion, RRF (tune k); equal tuning budget
+- [ ] Baseline validation: published BEIR SciFact BM25 / dense nDCG@10 as a sanity check (not exact reproduction unless configs identical)
+
+### RQ1: reliability
+- [ ] Matched-selectivity sweep (10/25/50/75/100%, per query) with random reference (seeded, same seeds across methods) and optimistic oracle reference (all gold + random fill)
+- [ ] Human-reference labels vs automatic labels (CQADupStack forums; ClimRetrieve E_human if finished)
+- [ ] Controlled label noise on CQADupStack: 0% control, 10/20/30% corruption, multiple seeds
+- [ ] Taxonomy vs flat k-means vs hierarchical k-means (3 -> 14), soft membership matched to taxonomy's mean topics per chunk
+- [ ] Cross-model complementarity: 2 rankers x {no filter, labels from model A, labels from model B} = 6 cells; test = difference-in-differences (does filtering help more when labeler != ranker?). ClimRetrieve + SciFact at 25% and 50%
+- [ ] Failure attribution: wrong routing vs wrong chunk label vs multi-topic question (use oracle routing)
+- [ ] Conditional analysis (optional): lexical overlap, semantic similarity, query specificity (routing entropy), evidence dispersion (# topics among gold), topic separability (silhouette), label quality
+
+Matching rule for selectivity: rank topic nodes / clusters by query score, add until the target is reached; record achieved selectivity.
+
+### RQ2: cost-effectiveness
+- [ ] Cost instrumentation: labeling time, hierarchy build time, storage bytes, routing overhead per query
+- [ ] Scale + ANN on arXiv subsets (100K, 1M): exact, HNSW, IVF-Flat, routing + ANN; latency at neighbor retention 0.90 / 0.95. Keep true neighbors and near-duplicate distractors in every subset
+- [ ] Recall-token frontier: prompt tokens to reach 80% recall (ClimRetrieve, SciFact)
+- [ ] Incremental update workload (mandatory): add 1% of corpus; time re-labeling, re-clustering, index update
+- [ ] Break-even and Pareto: Q* = (build + updates x per-update cost) / per-query saving, in compute-seconds; storage reported separately as a constraint; narrow / mixed / broad query mixes; only viable configs
+- [ ] Filtered HNSW pre- vs post-filter (optional)
+- [ ] Full 2.7M arXiv (optional)
+
+## Order of work
+1. Foundation (all four items) + cost instrumentation
+2. RQ1: selectivity sweep, human vs automatic labels, label noise, taxonomy vs k-means, cross-model 2x2
+3. RQ1 failure attribution + RQ2 scale, tokens, updates, break-even
+4. Optional items, figures, report
+
+Cut first: full arXiv, filtered HNSW variants, conditional regression, hierarchical k-means on arXiv, reranker.
+Never cut: foundation, RQ1 sweep / labels / noise / k-means / 2x2, RQ2 instrumentation / scale / updates / break-even.
+
+## Conventions
+- Every new variant plugs into `fv2.py`-style `(ranked_indices, candidate_count)` functions and `score_units`.
+- Every reported number is generated from a results JSON by a report script (as in REPORT.md / FILTER_V2_REPORT.md).
+- Commit pre-registration changes before the results they govern.
+
+## Phase status
+| Phase | Scope | Status |
+|---|---|---|
+| 1 | Pre-registration v2, unified loader, embedding cache, checks | **Done 2026-11-28.** Full local run (Windows, RTX 3050, 8 GB RAM): 0 FAIL. ClimRetrieve A 0.790 / 0.103 / 0.238, B_leaf − A −0.028; SciFact 5,183 docs / 300 queries; CQADupStack 457,199 docs / 13,145 queries, 12 forums. Sanity dense Recall@10: SciFact 0.830, CQADupStack 0.489 (2,000-query sample) |
+| 2 | Baselines: BM25 index, dense, hybrid, RRF, equal tuning, BEIR sanity check | Not started |
+| 3 | RQ1 matched-selectivity sweep, references, taxonomy vs k-means (incl. current B_leaf / B_pillar / D_matched on the best Phase 2 ranker) | Not started |
+| 4 | RQ1 labels: human vs automatic, label noise, cross-model 2×2, failure attribution | Not started |
+| 5 | RQ2: cost instrumentation, arXiv, ANN, updates, break-even | Not started |
+| 6 | Final report | Not started |
+
+## Decisions log
+- 2026-11-28: SciFact taxonomy rule fixed in preregistration_addendum_v2.md §8 (LLM proposes 3 fields / 12–15 subfields from 200 random abstracts; existing cosine assignment rule).
+- 2026-11-28: ClimRetrieve G question ids are `cq_NN` in sorted question-text order (matches question_texts.json).
+- 2026-11-28: CQADupStack ids are `<forum>/<original id>`; doc text = title + ". " + body.
+- 2026-11-28: Windows support: run_phase1.py runner (cross-platform), explicit UTF-8 file I/O, atomic BEIR downloads.
+- 2026-11-28: CQADupStack applies BEIR's ignore-identical-ids rule as a safeguard (Phase 1 full run: 0 query ids occur as doc ids, so it has no effect). Phase 2+ rankers still call `RetrievalDataset.mask_excluded`.
+- 2026-11-28: Embedding is resumable (10,000-text shards) for long CPU runs.
+- 2026-11-28: 8 GB RAM support: CQADupStack texts are disk-backed (LazyTexts, one-time streaming store in data/beir_raw/cqadupstack_prepared/); embeddings are assembled on disk and memory-mapped. Phase 2 BM25 on CQADupStack must also be memory-aware.

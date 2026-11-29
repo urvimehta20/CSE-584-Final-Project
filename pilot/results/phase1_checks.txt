@@ -1,0 +1,56 @@
+INFO  run: 2026-11-29T01:33:12.585308+00:00 | python 3.11.5 | Windows-10-10.0.26300-SP0 | smoke=None
+PASS  climretrieve/R qrel doc ids exist in corpus: 0 missing
+PASS  climretrieve/R no empty doc texts: 0 empty
+PASS  climretrieve/R doc ids unique
+PASS  climretrieve/R query ids unique
+PASS  climretrieve/R has eligible queries: 129 of 172
+PASS  climretrieve/R embedding rows match: docs (8464, 384), queries (172, 384)
+PASS  climretrieve/R doc embeddings L2-normalized
+PASS  climretrieve/G_annotated qrel doc ids exist in corpus: 0 missing
+PASS  climretrieve/G_annotated no empty doc texts: 0 empty
+PASS  climretrieve/G_annotated doc ids unique
+PASS  climretrieve/G_annotated query ids unique
+PASS  climretrieve/G_annotated has eligible queries: 22 of 26
+PASS  climretrieve/G_annotated embedding rows match: docs (8464, 384), queries (26, 384)
+PASS  climretrieve/G_annotated doc embeddings L2-normalized
+PASS  climretrieve/G_full qrel doc ids exist in corpus: 0 missing
+PASS  climretrieve/G_full no empty doc texts: 0 empty
+PASS  climretrieve/G_full doc ids unique
+PASS  climretrieve/G_full query ids unique
+PASS  climretrieve/G_full has eligible queries: 22 of 26
+PASS  climretrieve/G_full embedding rows match: docs (8464, 384), queries (26, 384)
+PASS  climretrieve/G_full doc embeddings L2-normalized
+PASS  climretrieve 8,464 chunks: 8464
+PASS  climretrieve 32 reports: 32
+PASS  climretrieve 16 core questions: 16
+PASS  climretrieve R gold always inside its report universe
+PASS  regression A_R capped R@50: 0.7898 (expected 0.790)
+PASS  regression A_G_full capped R@50: 0.1029 (expected 0.103)
+PASS  regression A_G_annotated capped R@50: 0.2384 (expected 0.238)
+PASS  harness B_leaf - A (R) capped R@50: -0.0276 (expected -0.028)
+PASS  imported ClimRetrieve embeddings match fresh bge-small: {"docs": {"n": 32, "min_cos": 0.9999999403953552, "mean_cos": 1.0}, "queries": {"n": 32, "min_cos": 0.9999999403953552, "mean_cos": 1.0}}
+PASS  scifact loaded: 5183 docs, 300 queries, 0.0s
+PASS  scifact qrel doc ids exist in corpus: 0 missing
+PASS  scifact no empty doc texts: 0 empty
+PASS  scifact doc ids unique
+PASS  scifact query ids unique
+PASS  scifact has eligible queries: 300 of 300
+PASS  scifact embedding rows match: docs (5183, 384), queries (300, 384)
+PASS  scifact doc embeddings L2-normalized
+INFO  scifact query ids that also occur as doc ids: 0 (excluded from rankings: False)
+PASS  scifact 300 test queries: 300
+PASS  scifact 5,183 docs: 5183
+INFO  scifact dense bge-small Recall@10 (sanity only; Phase 2 validates properly): 0.830 over 300 queries
+PASS  cqadupstack loaded: 457199 docs, 13145 queries, 0.3s
+PASS  cqadupstack qrel doc ids exist in corpus: 0 missing
+PASS  cqadupstack no empty doc texts: 0 empty
+PASS  cqadupstack doc ids unique
+PASS  cqadupstack query ids unique
+PASS  cqadupstack has eligible queries: 13145 of 13145
+PASS  cqadupstack embedding rows match: docs (457199, 384), queries (13145, 384)
+PASS  cqadupstack doc embeddings L2-normalized
+INFO  cqadupstack query ids that also occur as doc ids: 0 (excluded from rankings: True)
+PASS  cqadupstack 12 forums merged: 12 forums
+INFO  cqadupstack share of relevant posts in the query's forum: 1.000 (expected 1.000 by construction; true-forum filter is oracle-like, prereg v2 §7)
+INFO  cqadupstack dense bge-small Recall@10 (sanity only; Phase 2 validates properly): 0.489 over 2000 queries
+INFO  result: 0 FAIL

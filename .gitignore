@@ -5,3 +5,8 @@ pilot/data/raw/
 *.pyc
 .DS_Store
 .python-version
+# Phase 1+: downloaded / regenerable data and logs
+pilot/data/beir_raw/
+pilot/data/beir/
+pilot/data/cache/
+pilot/logs/
