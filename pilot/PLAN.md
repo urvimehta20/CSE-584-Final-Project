@@ -113,3 +113,4 @@ Never cut: foundation, RQ1 sweep / labels / noise / k-means / 2x2, RQ2 instrumen
 - 2026-11-28: Phase 2 BM25 uses standard English stopwords + Snowball stemming (no dataset-specific stoplist); the filter-v2 BM25 with its ClimRetrieve stoplist is kept as a legacy row.
 - 2026-11-28: Phase 2 observation recorded, not acted on: ClimRetrieve R, RRF chose k = 200 (grid edge) in both folds.
 - 2026-11-28: Phase 2 review fixes: BM25 returns only documents with a query term; RRF gives non-matching documents no BM25 rank; exact tie-breaking by doc index; duplicate comparisons removed before Holm; fold choices saved with the runs; exact BM25 vocabulary instead of hashing.
+- 2026-11-29: SciFact taxonomy proposed by Claude Opus 5.5 from title + first 400 chars of the 200 seed-42 sampled abstracts: 3 fields, 14 subfields (results/scifact_taxonomy.json, record in results/scifact_taxonomy_record.md). Committed before any Phase 3 result.

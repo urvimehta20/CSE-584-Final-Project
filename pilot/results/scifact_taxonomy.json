@@ -1,0 +1,116 @@
+{
+  "name": "SciFact topic taxonomy",
+  "version": "1.0",
+  "created": "2026-11-29",
+  "proposed_by": "Claude Opus 5.5 (claude-opus-5-5), in a chat session",
+  "rule": "pre-registration addendum v2 §8",
+  "input": "results/scifact_taxonomy_llm_input.txt (title + first 400 characters of the 200 abstracts in results/scifact_taxonomy_sample.txt, sha256 of LF text 5ba3db413866ec8f)",
+  "root": {
+    "id": "root",
+    "name": "Biomedical research",
+    "description": "Biomedical and life-science research: molecular and cell biology, mechanisms of disease in immunity, infection, cancer and organ systems, and clinical and population health research."
+  },
+  "pillars": [
+    {
+      "id": "MCB",
+      "name": "Molecular and cellular biology",
+      "description": "Basic molecular and cellular biology: gene regulation and chromatin, genome maintenance and the cell cycle, cell signaling and structure, development and stem cells, and genomics and evolution."
+    },
+    {
+      "id": "DIS",
+      "name": "Disease biology",
+      "description": "Mechanisms of disease studied in cells, animal models and patients: immunity and inflammation, infectious agents and vaccines, cancer biology, and neurological, cardiovascular, metabolic and renal pathophysiology."
+    },
+    {
+      "id": "CLN",
+      "name": "Clinical and population health",
+      "description": "Research on patients and populations: clinical trials and treatments, diagnosis and prognosis, epidemiology and prevention, and health services, policy and society."
+    }
+  ],
+  "leaves": [
+    {
+      "id": "mcb_gene_regulation",
+      "pillar": "MCB",
+      "name": "Chromatin, epigenetics and gene regulation",
+      "description": "Control of gene expression by chromatin structure, histone modifications, DNA methylation, transcription factors, enhancers, non-coding RNAs, RNA processing and RNA modification."
+    },
+    {
+      "id": "mcb_genome_cell_cycle",
+      "pillar": "MCB",
+      "name": "Genome maintenance and cell division",
+      "description": "DNA replication, DNA damage response and repair, telomeres and telomerase, chromosome organization and segregation, mitosis, cyclin-dependent kinases and genomic stability."
+    },
+    {
+      "id": "mcb_signaling_structure",
+      "pillar": "MCB",
+      "name": "Cell signaling, structure and metabolism",
+      "description": "Receptors, kinases, GTPases and second messengers, protein structure and enzymology, the cytoskeleton and cell adhesion, membrane trafficking, lipid and energy metabolism, autophagy, apoptosis and oxidative stress in cells."
+    },
+    {
+      "id": "mcb_development_stem_aging",
+      "pillar": "MCB",
+      "name": "Development, stem cells and aging",
+      "description": "Embryonic and tissue development, stem cells and pluripotency, reprogramming, regeneration, circadian clocks, cellular senescence, lifespan and aging in model organisms such as yeast, worms, flies and mice."
+    },
+    {
+      "id": "mcb_genomics_evolution_organismal",
+      "pillar": "MCB",
+      "name": "Genomics, evolution, plant and organismal biology",
+      "description": "Genome sequencing and analysis, population genetics and evolution, bioinformatics tools and computational models, plant biology and crops, ecology, and animal and food science."
+    },
+    {
+      "id": "dis_adaptive_immunity",
+      "pillar": "DIS",
+      "name": "Adaptive immunity and autoimmunity",
+      "description": "T and B lymphocytes, T cell receptor signaling and activation, regulatory T cells, antigen recognition, lymphocyte trafficking, allergy and autoimmune diseases such as multiple sclerosis and its animal models."
+    },
+    {
+      "id": "dis_innate_inflammation",
+      "pillar": "DIS",
+      "name": "Innate immunity and inflammation",
+      "description": "Macrophages, neutrophils and other myeloid cells, pattern-recognition receptors, cytokines and chemokines, inflammatory signaling, sepsis and endotoxin responses, and the resolution of inflammation."
+    },
+    {
+      "id": "dis_infection_vaccines",
+      "pillar": "DIS",
+      "name": "Infectious agents and vaccines",
+      "description": "Bacteria, viruses and parasites, virulence, host-pathogen interactions, antimicrobial resistance, tuberculosis, HIV and malaria biology, antiviral responses and vaccine development."
+    },
+    {
+      "id": "dis_cancer",
+      "pillar": "DIS",
+      "name": "Cancer biology",
+      "description": "Tumour initiation and progression, oncogenes and tumour suppressors, cancer signaling pathways, the tumour microenvironment, metastasis, leukemia and lymphoma biology, cancer stem cells and experimental cancer therapies."
+    },
+    {
+      "id": "dis_organ_pathophysiology",
+      "pillar": "DIS",
+      "name": "Neurological, cardiometabolic and organ pathophysiology",
+      "description": "Disease mechanisms in the nervous system, heart and blood vessels, kidney, liver and metabolism, including neurodegeneration, neural plasticity, obesity, diabetes, insulin resistance, hypertension and fibrosis."
+    },
+    {
+      "id": "cln_trials_treatment",
+      "pillar": "CLN",
+      "name": "Clinical trials and treatment",
+      "description": "Randomized trials, systematic reviews and meta-analyses of therapies, drug efficacy and safety, pharmacology, surgery, anesthesia and other clinical interventions in patients."
+    },
+    {
+      "id": "cln_diagnosis_prognosis",
+      "pillar": "CLN",
+      "name": "Diagnosis, prognosis and clinical assessment",
+      "description": "Diagnostic tests and their accuracy, biomarkers, clinical scores, medical imaging, pathology classification, screening tests and prognostic factors for patient outcomes."
+    },
+    {
+      "id": "cln_epidemiology_prevention",
+      "pillar": "CLN",
+      "name": "Epidemiology and prevention",
+      "description": "Population and cohort studies of disease risk factors and incidence, infectious disease surveillance, nutrition and diet assessment, physical activity, maternal and child health, and disease prevention."
+    },
+    {
+      "id": "cln_health_services_society",
+      "pillar": "CLN",
+      "name": "Health services, policy and society",
+      "description": "Access to care, health workforce and costs, medical education, health policy and planning, patient preferences and quality of life, questionnaires and surveys, and social influences on health."
+    }
+  ]
+}
