@@ -1,0 +1,15 @@
+{
+  "_note": "Phase 4 automatic forum labels for CQADupStack. One plain description per StackExchange forum, written from the forum name and the site's public topic before any Phase 4 result (no corpus text was used). Documents are labelled with the forum whose description embedding (bge-small, embedded like a document) has the highest cosine. Committed with results/phase4_protocol.md.",
+  "android": "Android phones, tablets and apps: setup, settings, rooting, updates, troubleshooting and using apps on Android devices.",
+  "english": "English language and usage: grammar, word meanings, word choice, etymology, punctuation, idioms and writing style.",
+  "gaming": "Video games: gameplay questions, game mechanics, strategies, achievements, consoles and PC gaming.",
+  "gis": "Geographic information systems: maps, spatial data, ArcGIS, QGIS, coordinate reference systems, rasters and geoprocessing.",
+  "mathematica": "Wolfram Mathematica: programming in the Wolfram Language, built-in functions, plotting, symbolic and numerical computation.",
+  "physics": "Physics: classical mechanics, electromagnetism, quantum mechanics, relativity, thermodynamics and physical concepts.",
+  "programmers": "Software development as a practice and profession: software design, architecture, development methods, licensing and careers.",
+  "stats": "Statistics and data analysis: probability, regression, hypothesis testing, machine learning and statistical modelling.",
+  "tex": "TeX and LaTeX typesetting: packages, document formatting, macros, fonts, tables, figures and bibliographies.",
+  "unix": "Unix and Linux systems: shell commands, bash scripting, system administration, file systems, processes and terminals.",
+  "webmasters": "Running websites: web hosting, domain names, search engine optimisation, analytics, redirects and site administration.",
+  "wordpress": "WordPress development and administration: themes, plugins, hooks, custom post types, queries and site configuration."
+}
