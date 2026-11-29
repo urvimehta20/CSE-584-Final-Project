@@ -1,0 +1,32 @@
+INFO  run: 2026-11-29T19:32:22.912232+00:00 | smoke=None
+PASS  climretrieve/R result present: 123 units, 18.9s
+PASS  climretrieve/G_annotated result present: 16 units, 21.7s
+PASS  climretrieve/G_full result present: 16 units, 60.9s
+PASS  scifact result present: 300 units, 668.9s
+PASS  climretrieve/R unfiltered = Phase 2 held-out hybrid (same ranker): 0.8436 vs 0.8436
+PASS  climretrieve/R oracle filter never below unfiltered: ok
+PASS  climretrieve/R matched filters reach their target selectivity: ok
+PASS  climretrieve/R k-means memberships calibrated to the taxonomy: taxonomy 2.73, flat 2.73, hier 2.73 topics/doc
+PASS  climretrieve/R unit count: 123
+PASS  climretrieve/R legacy B_leaf (dense ranking) reproduces filter v2: -0.0276 (expected -0.028)
+INFO  climretrieve/R primary contrast: best filter 0.819 vs unfiltered 0.844 (ratio 0.971, viable at 98%: False)
+PASS  climretrieve/G_annotated unfiltered = Phase 2 held-out hybrid (same ranker): 0.3425 vs 0.3425
+PASS  climretrieve/G_annotated oracle filter never below unfiltered: ok
+PASS  climretrieve/G_annotated matched filters reach their target selectivity: ok
+PASS  climretrieve/G_annotated k-means memberships calibrated to the taxonomy: taxonomy 2.73, flat 2.73, hier 2.73 topics/doc
+PASS  climretrieve/G_annotated unit count: 16
+INFO  climretrieve/G_annotated primary contrast: best filter 0.333 vs unfiltered 0.343 (ratio 0.971, viable at 98%: False)
+PASS  climretrieve/G_full unfiltered = Phase 2 held-out hybrid (same ranker): 0.1384 vs 0.1384
+PASS  climretrieve/G_full oracle filter never below unfiltered: ok
+PASS  climretrieve/G_full matched filters reach their target selectivity: ok
+PASS  climretrieve/G_full k-means memberships calibrated to the taxonomy: taxonomy 2.73, flat 2.73, hier 2.73 topics/doc
+PASS  climretrieve/G_full unit count: 16
+INFO  climretrieve/G_full primary contrast: best filter 0.128 vs unfiltered 0.138 (ratio 0.928, viable at 98%: False)
+PASS  scifact unfiltered = Phase 2 held-out hybrid (same ranker): 0.7348 vs 0.7348
+PASS  scifact oracle filter never below unfiltered: ok
+PASS  scifact matched filters reach their target selectivity: ok
+PASS  scifact k-means memberships calibrated to the taxonomy: taxonomy 2.07, flat 2.07, hier 2.07 topics/doc
+PASS  scifact uses the committed taxonomy (3 fields, 14 subfields): results/scifact_taxonomy.json
+PASS  scifact unit count: 300
+INFO  scifact primary contrast: best filter 0.733 vs unfiltered 0.735 (ratio 0.997, viable at 98%: True)
+INFO  result: 0 FAIL
