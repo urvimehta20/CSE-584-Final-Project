@@ -1,0 +1,45 @@
+INFO  run: 2026-11-29T23:51:49.085633+00:00 | smoke=None
+PASS  cqadupstack result present: 13145 queries, 725.6s
+PASS  cqadupstack unit count: 13145 (expected 13145)
+PASS  cqadupstack unfiltered = Phase 2 held-out hybrid (same pool): 0.3929 vs 0.3929
+PASS  cqadupstack true-forum routing keeps every relevant document
+PASS  cqadupstack oracle reference never below unfiltered: ok
+PASS  cqadupstack every filter reaches its target share: ok
+PASS  cqadupstack short kept lists (<10 pooled docs) at most 1% of queries: worst 0.00%
+INFO  cqadupstack labels: description accuracy 0.774, k-means purity 0.879, predicted-forum accuracy 0.779
+PASS  climretrieve/R noise/attribution result present: 123 units, 21.8s
+PASS  climretrieve/R unit count: 123
+PASS  climretrieve/R unfiltered = Phase 2 held-out hybrid: 0.8436 vs 0.8436
+PASS  climretrieve/G_annotated noise/attribution result present: 16 units, 16.3s
+PASS  climretrieve/G_annotated unit count: 16
+PASS  climretrieve/G_annotated unfiltered = Phase 2 held-out hybrid: 0.3425 vs 0.3425
+PASS  scifact noise/attribution result present: 300 units, 195.5s
+PASS  scifact unit count: 300
+PASS  scifact unfiltered = Phase 2 held-out hybrid: 0.7348 vs 0.7348
+PASS  cqadupstack noisy filters reach their target share: ok
+PASS  climretrieve/R clean-label rows = Phase 3 held-out values: max |diff| 0.00e+00
+PASS  climretrieve/R clean filters reach their target selectivity: ok
+INFO  climretrieve/R noise p=0.3: share of corrupted documents whose leaf set actually changed: 0.963
+PASS  climretrieve/G_annotated clean-label rows = Phase 3 held-out values: max |diff| 0.00e+00
+PASS  climretrieve/G_annotated clean filters reach their target selectivity: ok
+INFO  climretrieve/G_annotated noise p=0.3: share of corrupted documents whose leaf set actually changed: 0.963
+PASS  scifact clean-label rows = Phase 3 held-out values: max |diff| 0.00e+00
+PASS  scifact clean filters reach their target selectivity: ok
+INFO  scifact noise p=0.3: share of corrupted documents whose leaf set actually changed: 0.961
+PASS  climretrieve/R cross-model result present: 10.8s
+PASS  climretrieve/R dense A unfiltered = Phase 2 held-out dense: 0.7898 vs 0.7898
+INFO  climretrieve/R unfiltered dense B (e5-small): 0.7766 (A 0.7898)
+PASS  climretrieve/R cross-model filters reach their target selectivity: ok
+PASS  climretrieve/G_annotated cross-model result present: 10.3s
+PASS  climretrieve/G_annotated dense A unfiltered = Phase 2 held-out dense: 0.2384 vs 0.2384
+INFO  climretrieve/G_annotated unfiltered dense B (e5-small): 0.2849 (A 0.2384)
+PASS  climretrieve/G_annotated cross-model filters reach their target selectivity: ok
+PASS  scifact cross-model result present: 14.9s
+PASS  scifact dense A unfiltered = Phase 2 held-out dense: 0.7057 vs 0.7057
+INFO  scifact unfiltered dense B (e5-small): 0.6955 (A 0.7057)
+PASS  scifact cross-model filters reach their target selectivity: ok
+PASS  ClimRetrieve R (per report) attribution categories sum to the removed share: max gap 5.6e-17
+PASS  ClimRetrieve G_annotated attribution categories sum to the removed share: max gap 5.6e-17
+PASS  SciFact attribution categories sum to the removed share: max gap 2.8e-17
+PASS  CQADupStack attribution categories sum to the removed share: max gap 6.9e-18
+INFO  result: 0 FAIL
