@@ -1,4 +1,4 @@
-INFO  run: 2026-11-30T02:46:07.276358+00:00 | smoke=None
+INFO  run: 2026-12-01T05:40:49.750039+00:00 | smoke=None
 PASS  arxiv-medium results present: all families
 PASS  arxiv-medium corpus size: 100000 x 4096 (expected 100000 x 4096)
 PASS  arxiv-medium query sample: 2000

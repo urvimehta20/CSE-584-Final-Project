@@ -42,6 +42,7 @@ R_HNSW = (1, 2, 3, 4)
 EF_ROUTED = (32, 64, 128)
 KM_SAMPLE, KM_NITER = 50_000, 20
 UPDATE_SHARE = 0.01
+WARMUP = 50                     # untimed queries before each setting (added after the first full run)
 ADD_CHUNK = 20_000
 FAMILIES = ("flat", "hnsw", "ivf", "routed_flat_human", "routed_flat_kmeans", "routed_hnsw_human",
             "routed_hnsw_kmeans")
@@ -324,6 +325,8 @@ def evaluate_index(index, c, prep, configs, log):
     try:
         for p in configs:
             index.set(p)
+            for i in range(min(WARMUP, nq)):          # untimed: warm caches and the setting before timing
+                index.search(c.Q[i])
             lat = np.empty(nq)
             res = np.full((nq, K), -1, dtype=np.int64)
             scan = np.empty(nq)
@@ -373,7 +376,7 @@ def run_family(c, fam: str, prep: dict, log) -> dict:
     nbytes = idx.nbytes()
     rows = evaluate_index(idx, c, prep, _configs(fam, k), log)
     del idx
-    return {"family": fam, "build": mb.as_dict(), "update": mu.as_dict(), **extra,
+    return {"family": fam, "warmup_queries": WARMUP, "build": mb.as_dict(), "update": mu.as_dict(), **extra,
             "storage_bytes": nbytes, "stored_vectors": n_stored,
             "nlist": nlist_for(c.n) if fam == "ivf" else None, "rows": rows}
 
@@ -398,14 +401,14 @@ def summarize_rows(rows, spread_arr, has_ndcg):
     return out
 
 
-def run(corpora, smoke, force, log=print):
+def run(corpora, smoke, force, log=print, families=FAMILIES):
     from phase5_data import load_corpus
     for name in corpora:
         c = load_corpus(name, N_Q_SMOKE if smoke else N_Q, smoke, log)
         d = _paths(c.name)
         log(f"== {c.name}: {c.n} docs x {c.d}, {len(c.Q)} sampled queries, {len(c.topic_names)} human topics")
         prep = prepare(c, smoke, log)
-        for fam in FAMILIES:
+        for fam in families:
             path = d / f"{fam}.json"
             if path.exists() and not force:
                 log(f"  {fam}: cached")
@@ -425,8 +428,10 @@ def main(argv=None):
     ap.add_argument("--corpus", nargs="+", default=["arxiv", "cqadupstack"])
     ap.add_argument("--smoke", type=int, nargs="?", const=1000, default=None)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--family", nargs="+", default=list(FAMILIES), choices=list(FAMILIES),
+                    help="only these index families (with --force: recompute just these)")
     a = ap.parse_args(argv)
-    run(a.corpus, a.smoke, a.force)
+    run(a.corpus, a.smoke, a.force, families=a.family)
 
 
 if __name__ == "__main__":

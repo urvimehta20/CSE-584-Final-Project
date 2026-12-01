@@ -24,6 +24,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", nargs="?", const=1000, type=int, default=None)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--family", nargs="+", default=None,
+                    help="recompute only these index families, e.g. --family flat ivf routed_flat_human")
     a = ap.parse_args()
     try:
         import faiss  # noqa: F401
@@ -40,6 +42,8 @@ def main() -> int:
                 "TOKENIZERS_PARALLELISM": "false", "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"})
     py = sys.executable
     force = ["--force"] if a.force else []
+    if a.family:
+        force = ["--force", "--family", *a.family]
     steps = [
         ("[1/3] arXiv: download/convert once, then build, update and search every index family",
          [py, "src/phase5_ann.py", "--corpus", "arxiv", *smoke, *force]),

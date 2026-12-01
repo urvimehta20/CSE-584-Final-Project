@@ -79,6 +79,18 @@ def select(fams, mix, kind, thr):
     return out
 
 
+def regime(F: float, s: float) -> dict:
+    """When is the routed index cheaper in total compute than the baseline?
+
+    Total cost after Q queries: routed F_R + Q t_R, baseline F_B + Q t_B; F = F_R - F_B, s = t_B - t_R.
+    """
+    if s > 0:
+        return {"kind": "always", "q": 0.0} if F <= 0 else {"kind": "after", "q": F / s}
+    if s < 0:
+        return {"kind": "below", "q": F / s} if F < 0 else {"kind": "never", "q": None}
+    return {"kind": "always", "q": 0.0} if F < 0 else {"kind": "never", "q": None}
+
+
 def break_even(fams, sel, mix):
     rows = []
     for r in ROUTED:
@@ -90,23 +102,23 @@ def break_even(fams, sel, mix):
             s = (sel[b][mix]["latency_ms"] - sel[r][mix]["latency_ms"]) / 1000.0
             F = fixed_cost(fams[r]) - fixed_cost(fams[b])
             U = update_cost(fams[r]) - update_cost(fams[b])
-            if s <= 0:
-                q0 = q10 = None                        # no per-query saving: never pays back
-            else:
-                q0 = max(0.0, F / s)
-                q10 = max(0.0, (F + N_UPDATES * U) / s)
+            g0, g10 = regime(F, s), regime(F + N_UPDATES * U, s)
             rows.append({"routed": r, "baseline": b, "saving_ms": s * 1000, "extra_fixed_cpu_s": F,
-                         "extra_update_cpu_s": U, "q_star": q0, "q_star_10_updates": q10,
+                         "extra_update_cpu_s": U, "regime": g0, "regime_10_updates": g10,
+                         "q_star": g0["q"] if g0["kind"] in ("after", "always") else None,
+                         "q_star_10_updates": g10["q"] if g10["kind"] in ("after", "always") else None,
                          "storage_ratio": fams[r]["storage_bytes"] / fams[b]["storage_bytes"]})
     return rows
 
 
-def _fmt_q(x):
-    if x is None:
+def _fmt_regime(g):
+    if g["kind"] == "always":
+        return "always"
+    if g["kind"] == "never":
         return "never"
-    if x < 1:
-        return "0"
-    return f"{x:,.0f}" if x < 1e9 else f"{x:.2e}"
+    q = g["q"]
+    n = f"{q:,.0f}" if q < 1e9 else f"{q:.2e}"
+    return f"after {n} queries" if g["kind"] == "after" else f"below {n} queries"
 
 
 def _pareto(points):
@@ -168,7 +180,7 @@ def main(argv=None):
     ck.add("INFO", "run", f"{datetime.now(timezone.utc).isoformat()} | smoke={a.smoke}")
     md = ["# Phase 5 report: cost of topic-routed search (RQ2)", "",
           f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} from `results/phase5_results{suf}.json`. "
-          "Protocol: `results/phase5_protocol.md`. Every index is built on 99% of the corpus, then the held-out 1% is "
+          "Protocol: `results/phase5_protocol.md`, amended by `results/phase5_protocol_amendment.md`. Every index is built on 99% of the corpus, then the held-out 1% is "
           "added (update workload). Queries run one at a time on one thread. Build and update costs are CPU seconds "
           "(all threads). Break-even Q* = extra fixed cost / per-query saving, in compute seconds; storage is reported "
           "separately. The Windows CPU timer ticks about every 16 ms, so update costs below about 0.05 s are "
@@ -224,12 +236,17 @@ def main(argv=None):
                f"by how many human topics the exact top-10 spans: narrow (1 topic) {prep['mix_counts']['narrow']}, "
                f"broad (3+) {prep['mix_counts']['broad']}.", "",
                "### Build, update and storage", "",
-               "| Family | Build CPU s | + clustering / labelling CPU s | Update (1%) CPU s | Stored vectors | Index MB |",
-               "|---|---|---|---|---|---|"]
+               "| Family | Build CPU s | + clustering / labelling CPU s | Update (1%) CPU s | Stored vectors | Index MB "
+               "| Warm-up before timing |", "|---|---|---|---|---|---|---|"]
         for f in FAMILIES:
             x = fams[f]
             md.append(f"| {FAM[f]} | {x['build']['cpu_s']:.1f} | {x.get('cluster_cpu_s', 0) + x.get('label_build_cpu_s', 0):.1f} | "
-                      f"{update_cost(x):.2f} | {x['stored_vectors']:,} | {x['storage_bytes'] / 1e6:.0f} |")
+                      f"{update_cost(x):.2f} | {x['stored_vectors']:,} | {x['storage_bytes'] / 1e6:.0f} | "
+                      f"{x.get('warmup_queries', 0)} queries |")
+        cold = [f for f in FAMILIES if not fams[f].get("warmup_queries")]
+        if cold:
+            md += ["", f"Measured without warm-up (first run): {', '.join(FAM[f] for f in cold)}. Their first setting "
+                   "can be slower than it should be (cold caches); a selected setting marked † is such a first setting."]
         md += ["", "### All configurations (mixed queries)", "",
                "| Family | Setting | Latency ms | p95 ms | Retention@10 | " + ("nDCG@10 | " if is_cqa else "") + "Scanned share |",
                "|---|---|---|---|---|" + ("---|" if is_cqa else "") + "---|"]
@@ -248,8 +265,10 @@ def main(argv=None):
         for kind, thrs in kinds:
             label = "neighbour retention@10" if kind == "retention" else "nDCG@10 / exact nDCG@10"
             md += [f"### Cheapest configuration per family and break-even ({label})", "",
-                   "Q* = queries before the routed index has paid back its extra build cost against the baseline "
-                   f"(0 updates) and with {N_UPDATES} update batches of 1%; 'never' = no per-query saving.", ""]
+                   "Routed cheaper overall = when the routed index uses less total compute (build + queries) than the "
+                   "baseline: *after Q* queries* (faster queries repay a dearer build; Q* = pre-registered break-even), "
+                   "*below N queries* (cheaper build but slower queries: the baseline catches up after N queries), "
+                   f"*always* or *never*; also with {N_UPDATES} update batches of 1%.", ""]
             for thr in thrs:
                 for mix in MIXES:
                     if prep["mix_counts"][mix] == 0:
@@ -261,16 +280,21 @@ def main(argv=None):
                         "break_even": be}
                     if mix != "mixed" and kind != "retention":
                         continue
-                    sl = ", ".join(f"{FAM[f]} {sel[f][mix]['latency_ms']:.2f} ms" if sel[f] else f"{FAM[f]} none"
-                                   for f in FAMILIES)
+                    def _cold_first(f):
+                        return (not fams[f].get("warmup_queries") and sel[f] is not None
+                                and sel[f]["param"] == fams[f]["configs"][0]["param"] and f != "flat")
+                    sl = ", ".join((f"{FAM[f]} {sel[f][mix]['latency_ms']:.2f} ms" + (" †" if _cold_first(f) else ""))
+                                   if sel[f] else f"{FAM[f]} none" for f in FAMILIES)
                     md += [f"**{label} ≥ {thr}, {mix} queries** (n = {prep['mix_counts'][mix]}). Cheapest: {sl}.", ""]
                     if be:
-                        md += ["| Routed | vs baseline | Saving ms/query | Extra build CPU s | Extra update CPU s | Q* | "
-                               f"Q* ({N_UPDATES} updates) | Storage × |", "|---|---|---|---|---|---|---|---|"]
+                        md += ["| Routed | vs baseline | Saving ms/query | Extra build CPU s | Extra update CPU s | "
+                               f"Routed cheaper overall | … with {N_UPDATES} updates | Storage × |",
+                               "|---|---|---|---|---|---|---|---|"]
                         for r in be:
                             md.append(f"| {FAM[r['routed']]} | {FAM[r['baseline']]} | {r['saving_ms']:+.3f} | "
-                                      f"{r['extra_fixed_cpu_s']:+.1f} | {r['extra_update_cpu_s']:+.2f} | {_fmt_q(r['q_star'])} | "
-                                      f"{_fmt_q(r['q_star_10_updates'])} | {r['storage_ratio']:.2f} |")
+                                      f"{r['extra_fixed_cpu_s']:+.1f} | {r['extra_update_cpu_s']:+.2f} | "
+                                      f"{_fmt_regime(r['regime'])} | {_fmt_regime(r['regime_10_updates'])} | "
+                                      f"{r['storage_ratio']:.2f} |")
                         md.append("")
                     else:
                         md += ["No routed configuration meets this requirement.", ""]

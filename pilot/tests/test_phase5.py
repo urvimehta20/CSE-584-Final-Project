@@ -126,3 +126,12 @@ def test_end_to_end_with_fake_corpora(tmp_path, monkeypatch):
         assert fams["routed_flat_human"]["update"]["cpu_s"] >= 0
     assert "ndcg10" in res["corpora"]["cqadupstack"]["families"]["hnsw"]["configs"][0]["mixed"]
     assert (tmp_path / "results" / "figures" / "phase5_pareto_smoke.png").exists()
+
+
+def test_cost_regimes_both_ways():
+    assert rep.regime(10.0, 0.5) == {"kind": "after", "q": 20.0}       # dearer build, faster queries
+    assert rep.regime(-10.0, 0.5)["kind"] == "always"
+    assert rep.regime(-1917.0, -0.001098)["kind"] == "below"           # cheaper build, slower queries
+    assert abs(rep.regime(-1917.0, -0.001098)["q"] - 1917.0 / 0.001098) < 1e-6
+    assert rep.regime(5.0, -0.1)["kind"] == "never"
+    assert rep._fmt_regime({"kind": "below", "q": 1745901.6}) == "below 1,745,902 queries"
