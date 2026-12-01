@@ -1,0 +1,20 @@
+INFO  run: 2026-11-30T02:46:07.276358+00:00 | smoke=None
+PASS  arxiv-medium results present: all families
+PASS  arxiv-medium corpus size: 100000 x 4096 (expected 100000 x 4096)
+PASS  arxiv-medium query sample: 2000
+PASS  arxiv-medium exact top-10 matches the provided ground truth: mean overlap 1.0000
+PASS  arxiv-medium exact index retention: 1.0000
+PASS  arxiv-medium every document stored after the update (human topics: once per topic): ok
+PASS  arxiv-medium routed_flat_human: retention grows with r: [0.804, 0.974, 0.98, 0.982, 0.984, 0.986, 0.988, 0.99, 0.993, 0.996]
+PASS  arxiv-medium routed_flat_kmeans: retention grows with r: [0.622, 0.823, 0.898, 0.93, 0.949, 0.961, 0.976, 0.985, 0.992, 0.998]
+INFO  arxiv-medium topics: 37 human topics, 1.37 per doc; mixes narrow 1537, broad 82 of 2000
+PASS  cqadupstack results present: all families
+PASS  cqadupstack corpus size: 457199 x 384 (expected 457199 x 384)
+PASS  cqadupstack query sample: 2000
+PASS  cqadupstack exact top-10 matches Phase 2 dense: mean overlap 1.0000
+PASS  cqadupstack exact index retention: 1.0000
+PASS  cqadupstack every document stored after the update (human topics: once per topic): ok
+PASS  cqadupstack routed_flat_human: retention grows with r: [0.77, 0.893, 0.94, 0.966, 0.979, 0.986, 0.996, 0.999]
+PASS  cqadupstack routed_flat_kmeans: retention grows with r: [0.786, 0.921, 0.962, 0.978, 0.989, 0.993, 0.997, 1.0]
+INFO  cqadupstack topics: 12 human topics, 1.00 per doc; mixes narrow 1296, broad 314 of 2000
+INFO  result: 0 FAIL
