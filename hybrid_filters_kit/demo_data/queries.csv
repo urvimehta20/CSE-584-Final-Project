@@ -1,0 +1,31 @@
+query_id,question,doc_id,set
+q_00_0,Does the company report Scope 3 greenhouse gas emissions?,doc_00,core
+q_00_1,Does the company have targets to reduce water consumption?,doc_00,core
+q_00_2,Does the company have a strategy on waste management?,doc_00,core
+q_00_3,Does the board oversee climate-related risks?,doc_00,core
+q_00_4,Does the company provide climate training for employees?,doc_00,core
+q_01_0,Does the company report Scope 3 greenhouse gas emissions?,doc_01,core
+q_01_1,Does the company have targets to reduce water consumption?,doc_01,core
+q_01_2,Does the company have a strategy on waste management?,doc_01,core
+q_01_3,Does the board oversee climate-related risks?,doc_01,core
+q_01_4,Does the company provide climate training for employees?,doc_01,core
+q_02_0,Does the company report Scope 3 greenhouse gas emissions?,doc_02,core
+q_02_1,Does the company have targets to reduce water consumption?,doc_02,core
+q_02_2,Does the company have a strategy on waste management?,doc_02,core
+q_02_3,Does the board oversee climate-related risks?,doc_02,core
+q_02_4,Does the company provide climate training for employees?,doc_02,core
+q_03_0,Does the company report Scope 3 greenhouse gas emissions?,doc_03,core
+q_03_1,Does the company have targets to reduce water consumption?,doc_03,core
+q_03_2,Does the company have a strategy on waste management?,doc_03,core
+q_03_3,Does the board oversee climate-related risks?,doc_03,core
+q_03_4,Does the company provide climate training for employees?,doc_03,core
+q_04_0,Does the company report Scope 3 greenhouse gas emissions?,doc_04,core
+q_04_1,Does the company have targets to reduce water consumption?,doc_04,core
+q_04_2,Does the company have a strategy on waste management?,doc_04,core
+q_04_3,Does the board oversee climate-related risks?,doc_04,core
+q_04_4,Does the company provide climate training for employees?,doc_04,core
+q_05_0,Does the company report Scope 3 greenhouse gas emissions?,doc_05,core
+q_05_1,Does the company have targets to reduce water consumption?,doc_05,core
+q_05_2,Does the company have a strategy on waste management?,doc_05,core
+q_05_3,Does the board oversee climate-related risks?,doc_05,core
+q_05_4,Does the company provide climate training for employees?,doc_05,core

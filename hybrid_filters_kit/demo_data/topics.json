@@ -1,0 +1,51 @@
+{
+ "parents": [
+  {
+   "id": "E",
+   "name": "Environmental",
+   "description": "Environmental topics: emissions, water, waste and ecological impacts."
+  },
+  {
+   "id": "S",
+   "name": "Social",
+   "description": "Social topics: employees, training, health and communities."
+  },
+  {
+   "id": "G",
+   "name": "Governance",
+   "description": "Governance topics: board oversight, risk management and accountability."
+  }
+ ],
+ "leaves": [
+  {
+   "id": "e_emissions",
+   "parent": "E",
+   "name": "GHG emissions",
+   "description": "Greenhouse gas inventories and reduction targets across Scope 1, 2 and 3."
+  },
+  {
+   "id": "e_water",
+   "parent": "E",
+   "name": "Water",
+   "description": "Water consumption, withdrawal, scarcity and water-stressed regions."
+  },
+  {
+   "id": "e_waste",
+   "parent": "E",
+   "name": "Waste",
+   "description": "Waste generation, recycling, landfill diversion and circular packaging."
+  },
+  {
+   "id": "s_workforce",
+   "parent": "S",
+   "name": "Workforce",
+   "description": "Employees, training, skills development and labor practices."
+  },
+  {
+   "id": "g_board",
+   "parent": "G",
+   "name": "Board oversight",
+   "description": "Board and committee oversight of climate and sustainability risks."
+  }
+ ]
+}
