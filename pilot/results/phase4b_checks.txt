@@ -1,0 +1,20 @@
+INFO  run: 2026-12-01T22:39:24.218390+00:00 | smoke=None
+PASS  climretrieve/R result present: 123 units, 13.0s
+PASS  climretrieve/R unit count: 123
+PASS  climretrieve/R base hybrid = Phase 2 held-out hybrid: 0.8436 vs 0.8436
+PASS  climretrieve/R base dense = Phase 2 held-out dense: 0.7898 vs 0.7898
+PASS  climretrieve/R dense_soft_route reproduces the kit's published result: 0.818 (+0.028) vs kit 0.818 (+0.028)
+PASS  climretrieve/R dense_centroid reproduces the kit's published result: 0.793 (+0.004) vs kit 0.793 (+0.004)
+PASS  climretrieve/G_annotated result present: 16 units, 8.9s
+PASS  climretrieve/G_annotated unit count: 16
+PASS  climretrieve/G_annotated base hybrid = Phase 2 held-out hybrid: 0.3425 vs 0.3425
+PASS  climretrieve/G_annotated base dense = Phase 2 held-out dense: 0.2384 vs 0.2384
+PASS  scifact result present: 300 units, 22.9s
+PASS  scifact unit count: 300
+PASS  scifact base hybrid = Phase 2 held-out hybrid: 0.7348 vs 0.7348
+PASS  scifact base dense = Phase 2 held-out dense: 0.7057 vs 0.7057
+PASS  cqadupstack result present: 13145 units, 928.0s
+PASS  cqadupstack unit count: 13145
+PASS  cqadupstack base hybrid = Phase 2 held-out hybrid: 0.3929 vs 0.3929
+PASS  cqadupstack base dense = Phase 2 held-out dense: 0.3751 vs 0.3751
+INFO  result: 0 FAIL
