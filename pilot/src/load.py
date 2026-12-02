@@ -14,7 +14,6 @@ from config import (
     REPORT_LEVEL_PATH,
     RESULTS,
 )
-from inspect_data import inspect_one
 
 
 def _series_stats(s: pd.Series) -> dict:
@@ -31,12 +30,7 @@ def _series_stats(s: pd.Series) -> dict:
 
 def load_sources(inspect: bool = True) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     if inspect:
-        print("\n========== SOURCE FILE INSPECTION ==========")
-        inspect_one(REPORT_LEVEL_PATH)
-        inspect_one(BASE_PATH)
-        inspect_one(CORE_PATH)
-    else:
-        print("Skipping source-file reprint (tables already built).")
+        print(f"Reading {REPORT_LEVEL_PATH.name}, {BASE_PATH.name}, {CORE_PATH.name}")
     return pd.read_csv(REPORT_LEVEL_PATH), pd.read_excel(BASE_PATH), pd.read_excel(CORE_PATH)
 
 

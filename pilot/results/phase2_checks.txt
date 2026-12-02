@@ -1,0 +1,56 @@
+INFO  run: 2026-11-29T16:44:56.055786+00:00 | smoke=None
+PASS  climretrieve/R result present: 123 units, 5.9s
+PASS  climretrieve/G_annotated result present: 16 units, 2.6s
+PASS  climretrieve/G_full result present: 16 units, 3.7s
+PASS  scifact result present: 300 units, 28.3s
+PASS  cqadupstack result present: 13145 units, 1663.7s
+PASS  climretrieve/R all methods have metrics in [0, 1]
+PASS  climretrieve/R saved rankings reproduce held-out metrics: {"dense": true, "bm25": true, "hybrid": true, "rrf": true}
+PASS  climretrieve/R BM25 uses Snowball stemming (protocol): v2|pattern=sklearn-default|stop=sklearn-english|stem=snowball-english|vocab=exact
+PASS  climretrieve/R fold 0 choices inside grids: {"bm25": {"k1": 0.9, "b": 0.4}, "hybrid_w": 0.3, "rrf_k": 200}
+PASS  climretrieve/R fold 1 choices inside grids: {"bm25": {"k1": 1.2, "b": 0.4}, "hybrid_w": 0.5, "rrf_k": 200}
+PASS  climretrieve/R dense regression (capped R@50): 0.7898 (expected 0.790)
+PASS  climretrieve/R legacy filter-v2 dense: 0.7898 (expected 0.790)
+PASS  climretrieve/R legacy filter-v2 bm25_fv2: 0.7493 (expected 0.749)
+PASS  climretrieve/R legacy filter-v2 rrf_fv2: 0.8175 (expected 0.817)
+PASS  climretrieve/R legacy filter-v2 hybrid_lex_fv2: 0.8455 (expected 0.845)
+INFO  climretrieve/R best unfiltered ranker: hybrid
+PASS  climretrieve/G_annotated all methods have metrics in [0, 1]
+PASS  climretrieve/G_annotated saved rankings reproduce held-out metrics: {"dense": true, "bm25": true, "hybrid": true, "rrf": true}
+PASS  climretrieve/G_annotated BM25 uses Snowball stemming (protocol): v2|pattern=sklearn-default|stop=sklearn-english|stem=snowball-english|vocab=exact
+PASS  climretrieve/G_annotated fold 0 choices inside grids: {"bm25": {"k1": 1.5, "b": 0.75}, "hybrid_w": 0.3, "rrf_k": 100}
+PASS  climretrieve/G_annotated fold 1 choices inside grids: {"bm25": {"k1": 0.9, "b": 0.4}, "hybrid_w": 0.3, "rrf_k": 100}
+PASS  climretrieve/G_annotated dense regression (capped R@50): 0.2384 (expected 0.238)
+PASS  climretrieve/G_annotated unit count: 16
+INFO  climretrieve/G_annotated best unfiltered ranker: hybrid
+PASS  climretrieve/G_full all methods have metrics in [0, 1]
+PASS  climretrieve/G_full saved rankings reproduce held-out metrics: {"dense": true, "bm25": true, "hybrid": true, "rrf": true}
+PASS  climretrieve/G_full BM25 uses Snowball stemming (protocol): v2|pattern=sklearn-default|stop=sklearn-english|stem=snowball-english|vocab=exact
+PASS  climretrieve/G_full fold 0 choices inside grids: {"bm25": {"k1": 1.5, "b": 0.4}, "hybrid_w": 2.0, "rrf_k": 80}
+PASS  climretrieve/G_full fold 1 choices inside grids: {"bm25": {"k1": 1.2, "b": 0.75}, "hybrid_w": 0.5, "rrf_k": 1}
+PASS  climretrieve/G_full dense regression (capped R@50): 0.1029 (expected 0.103)
+PASS  climretrieve/G_full legacy filter-v2 dense: 0.1029 (expected 0.103)
+PASS  climretrieve/G_full legacy filter-v2 bm25_fv2: 0.1583 (expected 0.158)
+PASS  climretrieve/G_full legacy filter-v2 rrf_fv2: 0.1533 (expected 0.153)
+PASS  climretrieve/G_full legacy filter-v2 hybrid_lex_fv2: 0.1458 (expected 0.146)
+PASS  climretrieve/G_full unit count: 16
+INFO  climretrieve/G_full best unfiltered ranker: hybrid
+PASS  scifact all methods have metrics in [0, 1]
+PASS  scifact saved rankings reproduce held-out metrics: {"dense": true, "bm25": true, "hybrid": true, "rrf": true}
+PASS  scifact BM25 uses Snowball stemming (protocol): v2|pattern=sklearn-default|stop=sklearn-english|stem=snowball-english|vocab=exact
+PASS  scifact fold 0 choices inside grids: {"bm25": {"k1": 1.5, "b": 1.0}, "hybrid_w": 0.3, "rrf_k": 10}
+PASS  scifact fold 1 choices inside grids: {"bm25": {"k1": 1.5, "b": 0.75}, "hybrid_w": 0.2, "rrf_k": 20}
+PASS  scifact unit count: 300
+PASS  scifact BEIR sanity dense nDCG@10: ours 0.706 vs published 0.713 (bge-small-en-v1.5 model card (MTEB SciFact))
+PASS  scifact BEIR sanity bm25 nDCG@10: ours 0.681 vs published 0.665 (BEIR paper (Thakur et al., 2021))
+INFO  scifact best unfiltered ranker: hybrid
+PASS  cqadupstack all methods have metrics in [0, 1]
+PASS  cqadupstack saved rankings reproduce held-out metrics: {"dense": true, "bm25": true, "hybrid": true, "rrf": true}
+PASS  cqadupstack BM25 uses Snowball stemming (protocol): v2|pattern=sklearn-default|stop=sklearn-english|stem=snowball-english|vocab=exact
+PASS  cqadupstack fold 0 choices inside grids: {"bm25": {"k1": 0.9, "b": 1.0}, "hybrid_w": 0.2, "rrf_k": 5}
+PASS  cqadupstack fold 1 choices inside grids: {"bm25": {"k1": 0.9, "b": 1.0}, "hybrid_w": 0.2, "rrf_k": 1}
+PASS  cqadupstack unit count: 13145
+PASS  cqadupstack BEIR sanity dense nDCG@10: ours 0.391 vs published 0.391 (bge-small-en-v1.5 model card, mean of 12 MTEB CQADupStack forums)
+PASS  cqadupstack BEIR sanity bm25 nDCG@10: ours 0.279 vs published 0.299 (BEIR paper, CQADupStack average (not re-verified here))
+INFO  cqadupstack best unfiltered ranker: hybrid
+INFO  result: 0 FAIL

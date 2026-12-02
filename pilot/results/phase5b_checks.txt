@@ -1,0 +1,23 @@
+INFO  run: 2026-12-01T04:26:49.254511+00:00 | smoke=None
+PASS  climretrieve/R result present: 123 units, 16.8s
+PASS  climretrieve/R unit count: 123
+PASS  climretrieve/R unfiltered = Phase 2 held-out hybrid: 0.8436 vs 0.8436
+PASS  climretrieve/R filtered rankings = Phase 3 held-out values: max |diff| 0.0e+00
+PASS  climretrieve/R vectorized token curves = original project's functions: max diff 0.0
+PASS  climretrieve/R recall grows with the token budget: ok
+INFO  climretrieve/R tokenizer: o200k_base, median chunk 271 tokens
+PASS  climretrieve/G_annotated result present: 16 units, 15.6s
+PASS  climretrieve/G_annotated unit count: 16
+PASS  climretrieve/G_annotated unfiltered = Phase 2 held-out hybrid: 0.3425 vs 0.3425
+PASS  climretrieve/G_annotated filtered rankings = Phase 3 held-out values: max |diff| 0.0e+00
+PASS  climretrieve/G_annotated vectorized token curves = original project's functions: max diff 0.0
+PASS  climretrieve/G_annotated recall grows with the token budget: ok
+INFO  climretrieve/G_annotated tokenizer: o200k_base, median chunk 271 tokens
+PASS  scifact result present: 300 units, 25.8s
+PASS  scifact unit count: 300
+PASS  scifact unfiltered = Phase 2 held-out hybrid: 0.7348 vs 0.7348
+PASS  scifact filtered rankings = Phase 3 held-out values: max |diff| 0.0e+00
+PASS  scifact vectorized token curves = original project's functions: max diff 0.0
+PASS  scifact recall grows with the token budget: ok
+INFO  scifact tokenizer: o200k_base, median chunk 301 tokens
+INFO  result: 0 FAIL
