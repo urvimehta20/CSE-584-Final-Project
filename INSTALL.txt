@@ -1,0 +1,157 @@
+INSTALL.txt
+===========
+
+This project is Python (no C++/Java compile step). Installing the pinned
+wheels below is what “compiling” means here. Python 3.10 or newer is required
+(developed on 3.12). Commands assume a POSIX shell; Windows notes are at the
+end of each block.
+
+The working directory for every command is the repository root
+(CSE-584-Final-Project / CSE_584FInalProject).
+
+
+1. Python 3.10+ (only if `python3 --version` is missing or < 3.10)
+------------------------------------------------------------------
+
+macOS (Apple silicon or Intel, 64-bit installer):
+
+  curl -L -o python-3.12.10-macos11.pkg \
+    https://www.python.org/ftp/python/3.12.10/python-3.12.10-macos11.pkg
+  sudo installer -pkg python-3.12.10-macos11.pkg -target /
+
+Linux (build from source if the distro Python is too old):
+
+  curl -L -o Python-3.12.10.tgz \
+    https://www.python.org/ftp/python/3.12.10/Python-3.12.10.tgz
+  tar xf Python-3.12.10.tgz
+  cd Python-3.12.10
+  ./configure --enable-optimizations
+  make -j"$(nproc)"
+  sudo make altinstall
+  # then use python3.12 below
+
+Windows (64-bit):
+
+  Download https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+  Run it. Check “Add python.exe to PATH”. Then open a new Command Prompt.
+
+
+2. Virtual environment and Python packages
+------------------------------------------
+
+  python3 -m venv .venv
+  source .venv/bin/activate
+  # Windows Command Prompt:  .venv\Scripts\activate.bat
+  python -m pip install --upgrade pip
+
+Install the exact versions used in the paper (all are wheels on PyPI; pip
+fetches them from the URLs below, you do not download them by hand):
+
+  python -m pip install \
+    pandas==2.2.3 \
+    pyarrow==18.1.0 \
+    numpy==2.2.6 \
+    openpyxl==3.1.5 \
+    sentence-transformers==3.4.1 \
+    faiss-cpu==1.9.0 \
+    scikit-learn==1.6.1 \
+    matplotlib==3.10.1 \
+    threadpoolctl==3.6.0 \
+    torch==2.6.0 \
+    tiktoken==0.9.0 \
+    pytest \
+    truststore \
+    snowballstemmer \
+    scipy
+
+Equivalent one-liner against the lockfile in the repo:
+
+  python -m pip install -r pilot/requirements.txt
+  python -m pip install scipy
+
+Package index pages (pip uses these automatically):
+
+  https://pypi.org/project/pandas/2.2.3/
+  https://pypi.org/project/pyarrow/18.1.0/
+  https://pypi.org/project/numpy/2.2.6/
+  https://pypi.org/project/openpyxl/3.1.5/
+  https://pypi.org/project/sentence-transformers/3.4.1/
+  https://pypi.org/project/faiss-cpu/1.9.0/
+  https://pypi.org/project/scikit-learn/1.6.1/
+  https://pypi.org/project/matplotlib/3.10.1/
+  https://pypi.org/project/threadpoolctl/3.6.0/
+  https://pypi.org/project/torch/2.6.0/
+  https://pypi.org/project/tiktoken/0.9.0/
+  https://pypi.org/project/pytest/
+  https://pypi.org/project/truststore/
+  https://pypi.org/project/snowballstemmer/
+  https://pypi.org/project/scipy/
+
+`sentence-transformers` pulls in Hugging Face `huggingface_hub`, which is
+used to fetch the encoder and (for Phase 5) the FANNS arXiv tensors.
+
+Check the install:
+
+  python -c "import torch, faiss, sentence_transformers, tiktoken, sklearn, pandas, numpy; print('ok', torch.__version__)"
+
+
+3. Encoder weights (first run only; pip does not bundle the model)
+------------------------------------------------------------------
+
+Phase 1 / any embedding call downloads BGE-small from Hugging Face:
+
+  https://huggingface.co/BAAI/bge-small-en-v1.5
+
+No extra command is required. The first call to
+`python pilot/run_phase1.py --smoke` (see README.txt) stores the weights in
+the Hugging Face cache (`~/.cache/huggingface/`). To prefetch:
+
+  python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('BAAI/bge-small-en-v1.5')"
+
+Phase 4 optionally downloads a second encoder:
+
+  https://huggingface.co/intfloat/e5-small-v2
+
+
+4. Optional datasets for a *full* paper rerun (not needed to read frozen reports)
+---------------------------------------------------------------------------------
+
+ClimRetrieve (only if you rebuild tables; clone URL used by load.py):
+
+  git clone https://github.com/tobischimanski/ClimRetrieve.git pilot/data/raw/ClimRetrieve
+  PYTHONPATH=pilot/src python -m load
+
+BEIR SciFact and CQADupStack (Phase 1 downloads these itself). Direct zips if
+you want to place them by hand in pilot/data/beir_raw/:
+
+  https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip
+  https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/cqadupstack.zip
+
+  mkdir -p pilot/data/beir_raw
+  curl -L -o pilot/data/beir_raw/scifact.zip \
+    https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip
+  curl -L -o pilot/data/beir_raw/cqadupstack.zip \
+    https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/cqadupstack.zip
+
+FANNS arXiv embeddings (Phase 5 downloads these itself):
+
+  https://huggingface.co/datasets/SPCL/arxiv-for-fanns-small
+  https://huggingface.co/datasets/SPCL/arxiv-for-fanns-medium
+
+  (--smoke uses -small, ~200 MB; full run uses -medium, ~1.9 GB)
+
+
+5. Confirm the source runs
+--------------------------
+
+Small bundled text data (no BEIR/arXiv download):
+
+  cd hybrid_filters_kit
+  python evaluate.py --data demo_data --metric ndcg@3
+  cd ..
+
+Paper-harness smoke (downloads SciFact + a CQADupStack slice + BGE weights):
+
+  python pilot/run_phase1.py --smoke
+
+Expect 0 FAIL in pilot/results/phase1_checks_smoke.txt.
