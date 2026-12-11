@@ -1,6 +1,6 @@
 # Hybrid Filters Kit: run 15 retrieval filters on your own dataset
 
-This kit packages every filtering method tested in the CSE 584 filter study (ClimRetrieve, hierarchy-guided
+Paper experiments and install: see the [root README](../README.md). This kit packages every filtering method tested in the CSE 584 study (ClimRetrieve, hierarchy-guided
 vector retrieval) so you can run all of them on **your** dataset. It uses exactly the same tuning and
 statistics as the study.
 

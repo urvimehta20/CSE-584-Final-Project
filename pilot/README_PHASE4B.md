@@ -1,5 +1,7 @@
 # Phase 4B: topics as a soft signal (RQ1 robustness), how to run
 
+This file is the Phase 4B run notes.
+
 Phases 3–4 tested topics as a hard filter. This phase tests the soft filters from the hybrid-filters kit (topics add
 a score bonus; nothing is removed) on every dataset, on top of the Phase 2 hybrid ranker, plus a topic-free control
 and a replication of the kit's dense results. Rules: `results/phase4b_protocol.md`.

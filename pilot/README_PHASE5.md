@@ -1,5 +1,7 @@
 # Phase 5 (part A): cost of topic-routed search (RQ2), how to run
 
+This file is the Phase 5 run notes.
+
 Measures whether routing queries to topic partitions saves enough per-query compute to pay back its build and update
 costs, compared with unfiltered exact search and unfiltered ANN indexes (HNSW, IVF-Flat), at fixed quality
 requirements. Corpora: arXiv-medium (100,000 papers, 4096-d, downloaded once, about 1.9 GB) and CQADupStack

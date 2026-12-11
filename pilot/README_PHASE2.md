@@ -1,5 +1,7 @@
 # Phase 2: strong unfiltered baselines (how to run)
 
+This file is the Phase 2 run notes.
+
 Runs dense, BM25, hybrid fusion and RRF on every dataset with the same tuning budget, compares them with paired
 bootstrap CIs, checks BM25 / dense against published BEIR numbers, and picks the **best unfiltered ranker per
 dataset**, which Phase 3 uses as the base for the filtering experiments. Rules: `results/phase2_protocol.md`.

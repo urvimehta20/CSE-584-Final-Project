@@ -1,6 +1,6 @@
 # Filter v2: hybrid lexical-semantic filter
 
-This branch only **adds** files. No existing file is modified, so it merges cleanly into `main`.
+To clone, install, and reproduce, start at the [root README](../README.md). This file documents the 15-variant filter survey (`hybrid_lex` vs dense A vs hard `B_leaf`).
 
 ## What it is
 

@@ -1,9 +1,10 @@
 # Phase 1: foundation (how to run)
 
-Builds the shared foundation for the baseline evaluation (see `PLAN.md`): pre-registration v2, one loader for all
-datasets, an embedding cache, and acceptance checks. **No new experiments.**
+To clone, install, and reproduce the paper, start at the [root README](../README.md). This file is the Phase 1 run notes.
 
-## Files in this bundle
+Builds the shared foundation for later experiments 
+
+## Files
 | File | What it does |
 |---|---|
 | `results/preregistration_addendum_v2.md` | Quality requirements, primary contrast, known biases, SciFact taxonomy rule. **Commit first, alone.** |

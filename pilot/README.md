@@ -1,5 +1,7 @@
 # Experiments
 
+Install, frozen reports, smoke run, and full rerun: see the root [`README.md`](../README.md).
+
 Python 3.10+, CPU is enough to **read** the frozen reports. Re-running SciFact / CQADupStack / arXiv needs disk, RAM, and a first-time download.
 
 ```bash

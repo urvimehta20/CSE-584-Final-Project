@@ -1,6 +1,8 @@
 # Phase 5B and the Phase 5A update, how to run
 
-This bundle does two things:
+This file is the Phase 5B run notes.
+
+This phase does two things:
 1. **Phase 5A update.** Adds 50 untimed warm-up queries before each timed setting, re-runs the cheap index families
    (exact, IVF-Flat, routed exact) on both corpora, and reports break-even in both directions (when routing is
    cheaper because of faster queries, and when it is cheaper because of a cheaper build). Rules:

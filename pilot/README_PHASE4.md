@@ -1,5 +1,7 @@
 # Phase 4: label quality (RQ1), how to run
 
+This file is the Phase 4 run notes.
+
 Tests how much topic filtering depends on label quality:
 1. human forum labels vs automatic labels on CQADupStack, with the true forum and a predicted forum as routers;
 2. controlled label noise on CQADupStack, ClimRetrieve and SciFact;

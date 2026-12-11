@@ -1,5 +1,7 @@
 # Phase 3: topic filters at matched selectivity (RQ1), how to run
 
+To clone, install, and reproduce the paper, start at the [root README](../README.md). This file is the Phase 3 run notes.
+
 Tests whether topic filters lose relevant evidence and whether any filter can match or beat the best unfiltered
 ranker (hybrid, from Phase 2). Every filter keeps a subset of the same hybrid ranking, compared with random pruning
 and an oracle filter that keep the same number of documents. Rules: `results/phase3_protocol.md`.
