@@ -1,0 +1,13 @@
+setting,method,k,original_hits,filtered_hits,lost_hits,gained_hits,net_change
+G,embedding,20,29,29,0,0,0
+G,embedding,50,51,51,0,0,0
+G,embedding,100,78,78,0,0,0
+G,llm,20,29,29,2,2,0
+G,llm,50,51,52,3,4,1
+G,llm,100,78,78,7,7,0
+R,embedding,20,265,264,2,1,-1
+R,embedding,50,377,374,5,2,-3
+R,embedding,100,461,460,8,7,-1
+R,llm,20,265,260,35,30,-5
+R,llm,50,377,364,55,42,-13
+R,llm,100,461,409,72,20,-52

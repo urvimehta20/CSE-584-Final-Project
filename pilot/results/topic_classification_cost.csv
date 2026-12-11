@@ -1,0 +1,2 @@
+model,prompt_version,paragraphs,mean_inference_seconds,median_inference_seconds,total_inference_seconds,total_inference_hours
+qwen2.5-7b-instruct-mlx,v1,8464,0.7746978283130616,0.7248130414991465,6557.042418841753,1.821400671900487

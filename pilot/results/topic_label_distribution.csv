@@ -1,0 +1,57 @@
+method,topic,topic_name,pillar,assigned_count,assigned_fraction,gold_assigned_count
+BGE_original,e_physical_climate_risk,Physical climate risk,E,768,0.09073724007561437,104
+BGE_original,e_transition_risk,Transition risk,E,570,0.06734404536862004,73
+BGE_original,e_climate_adaptation,Climate adaptation,E,1160,0.13705103969754254,167
+BGE_original,e_ghg_emissions,GHG emissions,E,3525,0.4164697542533081,301
+BGE_original,e_energy,Energy,E,1706,0.20155954631379963,200
+BGE_original,e_water,Water,E,1742,0.20581285444234404,209
+BGE_original,e_biodiversity,Biodiversity,E,766,0.09050094517958412,126
+BGE_original,e_waste,Waste and circularity,E,1957,0.23121455576559546,245
+BGE_original,s_workforce,Workforce,S,2072,0.2448015122873346,201
+BGE_original,s_health_safety,Health and safety,S,2532,0.29914933837429114,119
+BGE_original,s_community,Community,S,3211,0.37937145557655955,177
+BGE_original,g_board_oversight,Board oversight,G,1031,0.12181001890359168,80
+BGE_original,g_risk_management,Risk management,G,1594,0.18832703213610585,186
+BGE_original,g_ethics,Ethics,G,465,0.05493856332703213,17
+BGE_threshold_R,e_physical_climate_risk,Physical climate risk,E,307,0.03627126654064272,57
+BGE_threshold_R,e_transition_risk,Transition risk,E,181,0.02138468809073724,31
+BGE_threshold_R,e_climate_adaptation,Climate adaptation,E,406,0.04796786389413989,65
+BGE_threshold_R,e_ghg_emissions,GHG emissions,E,1747,0.20640359168241965,198
+BGE_threshold_R,e_energy,Energy,E,707,0.08353024574669188,88
+BGE_threshold_R,e_water,Water,E,561,0.06628071833648393,93
+BGE_threshold_R,e_biodiversity,Biodiversity,E,224,0.026465028355387523,40
+BGE_threshold_R,e_waste,Waste and circularity,E,750,0.08861058601134215,110
+BGE_threshold_R,s_workforce,Workforce,S,653,0.07715028355387524,68
+BGE_threshold_R,s_health_safety,Health and safety,S,608,0.07183364839319471,19
+BGE_threshold_R,s_community,Community,S,745,0.08801984877126653,60
+BGE_threshold_R,g_board_oversight,Board oversight,G,364,0.04300567107750473,29
+BGE_threshold_R,g_risk_management,Risk management,G,657,0.07762287334593573,93
+BGE_threshold_R,g_ethics,Ethics,G,139,0.01642249527410208,5
+BGE_threshold_G,e_physical_climate_risk,Physical climate risk,E,281,0.033199432892249525,54
+BGE_threshold_G,e_transition_risk,Transition risk,E,163,0.01925803402646503,28
+BGE_threshold_G,e_climate_adaptation,Climate adaptation,E,332,0.039224952741020794,53
+BGE_threshold_G,e_ghg_emissions,GHG emissions,E,1608,0.1899810964083176,179
+BGE_threshold_G,e_energy,Energy,E,631,0.07455103969754254,80
+BGE_threshold_G,e_water,Water,E,478,0.05647448015122873,80
+BGE_threshold_G,e_biodiversity,Biodiversity,E,189,0.022329867674858225,34
+BGE_threshold_G,e_waste,Waste and circularity,E,665,0.07856805293005671,103
+BGE_threshold_G,s_workforce,Workforce,S,542,0.0640359168241966,55
+BGE_threshold_G,s_health_safety,Health and safety,S,533,0.0629725897920605,14
+BGE_threshold_G,s_community,Community,S,621,0.07336956521739131,46
+BGE_threshold_G,g_board_oversight,Board oversight,G,314,0.03709829867674858,26
+BGE_threshold_G,g_risk_management,Risk management,G,571,0.06746219281663517,84
+BGE_threshold_G,g_ethics,Ethics,G,116,0.013705103969754254,5
+Qwen_7B,e_physical_climate_risk,Physical climate risk,E,225,0.026583175803402647,41
+Qwen_7B,e_transition_risk,Transition risk,E,439,0.051866729678638944,65
+Qwen_7B,e_climate_adaptation,Climate adaptation,E,59,0.006970699432892249,10
+Qwen_7B,e_ghg_emissions,GHG emissions,E,1281,0.1513468809073724,158
+Qwen_7B,e_energy,Energy,E,856,0.10113421550094517,108
+Qwen_7B,e_water,Water,E,260,0.030718336483931945,56
+Qwen_7B,e_biodiversity,Biodiversity,E,304,0.035916824196597356,42
+Qwen_7B,e_waste,Waste and circularity,E,343,0.040524574669187144,49
+Qwen_7B,s_workforce,Workforce,S,455,0.05375708884688091,24
+Qwen_7B,s_health_safety,Health and safety,S,300,0.03544423440453686,19
+Qwen_7B,s_community,Community,S,318,0.03757088846880907,36
+Qwen_7B,g_board_oversight,Board oversight,G,271,0.0320179584120983,28
+Qwen_7B,g_risk_management,Risk management,G,498,0.05883742911153119,53
+Qwen_7B,g_ethics,Ethics,G,156,0.018431001890359167,6

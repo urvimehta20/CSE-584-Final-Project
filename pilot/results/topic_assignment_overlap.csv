@@ -1,0 +1,4 @@
+comparison,mean_jaccard_nonempty_union,exact_match,both_unassigned,both_assigned
+BGE_original_vs_Qwen,0.17421392243284964,0.06285444234404537,0,3638
+BGE_threshold_R_vs_Qwen,0.33385553850793354,0.5476134215500945,3746,2820
+BGE_threshold_G_vs_Qwen,0.3385826338517216,0.5668714555765595,3893,2708

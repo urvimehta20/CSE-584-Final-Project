@@ -1,0 +1,835 @@
+setting,question,unit_id,method,k,n_gold,original_hits,filtered_hits,lost_hits,gained_hits,net_change
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,embedding,20,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,embedding,50,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,embedding,100,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,llm,20,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,llm,50,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0000,llm,100,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,embedding,20,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,embedding,50,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,embedding,100,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,llm,20,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,llm,50,4,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0001,llm,100,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,embedding,20,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,embedding,50,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,embedding,100,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,llm,20,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,llm,50,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0002,llm,100,4,4,4,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,embedding,20,4,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,embedding,50,4,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,embedding,100,4,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,llm,20,4,1,2,0,1,1
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,llm,50,4,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0003,llm,100,4,3,3,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,embedding,20,2,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,embedding,50,2,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,embedding,100,2,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,llm,20,2,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,llm,50,2,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0004,llm,100,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,embedding,20,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,embedding,50,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,embedding,100,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,llm,20,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,llm,50,2,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0005,llm,100,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,embedding,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,embedding,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,embedding,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,llm,20,1,1,0,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,llm,50,1,1,0,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0006,llm,100,1,1,0,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,embedding,20,5,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,embedding,50,5,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,embedding,100,5,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,llm,20,5,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,llm,50,5,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0007,llm,100,5,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,embedding,20,9,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,embedding,50,9,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,embedding,100,9,8,9,0,1,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,llm,20,9,4,3,1,0,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,llm,50,9,4,5,1,2,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0008,llm,100,9,8,7,2,1,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,embedding,20,5,0,0,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,embedding,50,5,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,embedding,100,5,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,llm,20,5,0,0,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,llm,50,5,5,4,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0009,llm,100,5,5,4,1,0,-1
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,embedding,20,4,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,embedding,50,4,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,embedding,100,4,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,llm,20,4,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,llm,50,4,3,2,1,0,-1
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0010,llm,100,4,3,2,1,0,-1
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,embedding,20,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,embedding,50,7,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,embedding,100,7,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,llm,20,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,llm,50,7,4,3,1,0,-1
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0011,llm,100,7,5,3,2,0,-2
+R,Does the company have a strategy on waste management?,q_0012,embedding,20,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0012,embedding,50,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0012,embedding,100,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0012,llm,20,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0012,llm,50,4,4,4,0,0,0
+R,Does the company have a strategy on waste management?,q_0012,llm,100,4,4,4,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,embedding,20,3,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,embedding,50,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,embedding,100,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,llm,20,3,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,llm,50,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0013,llm,100,3,2,2,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,embedding,20,1,0,0,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,embedding,50,1,0,0,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,embedding,100,1,1,1,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,llm,20,1,0,0,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,llm,50,1,0,0,0,0,0
+R,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,q_0014,llm,100,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,embedding,20,4,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,embedding,50,4,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,embedding,100,4,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,llm,20,4,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,llm,50,4,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0015,llm,100,4,4,4,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,embedding,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,embedding,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,embedding,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,llm,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,llm,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0016,llm,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,embedding,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,embedding,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,embedding,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,llm,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,llm,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0018,llm,100,1,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,embedding,20,7,2,2,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,embedding,50,7,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,embedding,100,7,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,llm,20,7,2,2,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,llm,50,7,4,5,0,1,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0019,llm,100,7,6,5,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,embedding,20,5,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,embedding,50,5,5,4,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,embedding,100,5,5,4,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,llm,20,5,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,llm,50,5,5,3,2,0,-2
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0020,llm,100,5,5,3,2,0,-2
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,embedding,20,3,3,3,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,embedding,50,3,3,3,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,embedding,100,3,3,3,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,llm,20,3,3,1,2,0,-2
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,llm,50,3,3,1,2,0,-2
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0021,llm,100,3,3,1,2,0,-2
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,embedding,20,4,3,3,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,embedding,50,4,4,4,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,embedding,100,4,4,4,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,llm,20,4,3,4,0,1,1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,llm,50,4,4,4,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0022,llm,100,4,4,4,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,embedding,20,1,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,embedding,50,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,embedding,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,llm,20,1,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,llm,50,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0024,llm,100,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,embedding,20,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,embedding,50,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,embedding,100,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,llm,20,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,llm,50,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0028,llm,100,2,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,embedding,20,1,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,embedding,50,1,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,embedding,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,llm,20,1,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,llm,50,1,0,1,0,1,1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0029,llm,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,embedding,20,6,4,4,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,embedding,50,6,6,6,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,embedding,100,6,6,6,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,llm,20,6,4,6,0,2,2
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,llm,50,6,6,6,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0030,llm,100,6,6,6,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,embedding,20,3,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,embedding,50,3,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,embedding,100,3,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,llm,20,3,2,1,1,0,-1
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,llm,50,3,2,1,1,0,-1
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0031,llm,100,3,2,2,1,1,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,embedding,20,8,7,7,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,embedding,50,8,8,8,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,embedding,100,8,8,8,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,llm,20,8,7,7,1,1,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,llm,50,8,8,7,1,0,-1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0032,llm,100,8,8,7,1,0,-1
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,embedding,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,embedding,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,embedding,100,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,llm,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,llm,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0033,llm,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,embedding,20,12,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,embedding,50,12,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,embedding,100,12,7,8,0,1,1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,llm,20,12,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,llm,50,12,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0034,llm,100,12,7,8,1,2,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,embedding,20,10,2,2,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,embedding,50,10,5,5,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,embedding,100,10,8,8,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,llm,20,10,2,3,1,2,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,llm,50,10,5,7,1,3,2
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0035,llm,100,10,8,7,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,embedding,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,embedding,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,embedding,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,llm,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,llm,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0036,llm,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,embedding,20,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,embedding,50,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,embedding,100,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,llm,20,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,llm,50,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0038,llm,100,2,2,2,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,embedding,20,4,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,embedding,50,4,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,embedding,100,4,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,llm,20,4,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,llm,50,4,4,3,1,0,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0039,llm,100,4,4,3,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,embedding,20,6,5,6,0,1,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,embedding,50,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,embedding,100,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,llm,20,6,5,4,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,llm,50,6,6,4,2,0,-2
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0040,llm,100,6,6,4,2,0,-2
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,embedding,20,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,embedding,50,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,embedding,100,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,llm,20,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,llm,50,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0052,llm,100,1,1,1,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,embedding,20,2,2,2,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,embedding,50,2,2,2,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,embedding,100,2,2,2,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,llm,20,2,2,2,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,llm,50,2,2,2,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0053,llm,100,2,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,embedding,20,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,embedding,50,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,embedding,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,llm,20,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,llm,50,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0054,llm,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,embedding,20,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,embedding,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,embedding,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,llm,20,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,llm,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0055,llm,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,embedding,20,5,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,embedding,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,embedding,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,llm,20,5,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,llm,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0056,llm,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,embedding,20,5,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,embedding,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,embedding,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,llm,20,5,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,llm,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0057,llm,100,5,5,5,0,0,0
+R,Does the company have a strategy on waste management?,q_0058,embedding,20,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0058,embedding,50,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0058,embedding,100,1,1,1,0,0,0
+R,Does the company have a strategy on waste management?,q_0058,llm,20,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0058,llm,50,1,0,1,0,1,1
+R,Does the company have a strategy on waste management?,q_0058,llm,100,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,embedding,20,3,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,embedding,50,3,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,embedding,100,3,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,llm,20,3,3,2,1,0,-1
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,llm,50,3,3,2,1,0,-1
+R,Does the company identify any impacts of its business activities on the environment?,q_0059,llm,100,3,3,2,1,0,-1
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,embedding,20,1,0,0,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,embedding,50,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,embedding,100,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,llm,20,1,0,0,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,llm,50,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0061,llm,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,embedding,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,embedding,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,embedding,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,llm,20,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,llm,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0062,llm,100,1,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,embedding,20,4,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,embedding,50,4,2,2,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,embedding,100,4,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,llm,20,4,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,llm,50,4,2,3,0,1,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0065,llm,100,4,3,4,0,1,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,embedding,20,8,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,embedding,50,8,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,embedding,100,8,7,7,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,llm,20,8,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,llm,50,8,6,7,0,1,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0066,llm,100,8,7,7,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,embedding,20,11,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,embedding,50,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,embedding,100,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,llm,20,11,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,llm,50,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0067,llm,100,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,embedding,20,11,6,6,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,embedding,50,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,embedding,100,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,llm,20,11,6,6,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,llm,50,11,9,9,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0068,llm,100,11,9,9,0,0,0
+R,Does the company have a strategy on waste management?,q_0069,embedding,20,3,2,2,0,0,0
+R,Does the company have a strategy on waste management?,q_0069,embedding,50,3,2,2,0,0,0
+R,Does the company have a strategy on waste management?,q_0069,embedding,100,3,3,3,0,0,0
+R,Does the company have a strategy on waste management?,q_0069,llm,20,3,2,2,0,0,0
+R,Does the company have a strategy on waste management?,q_0069,llm,50,3,2,3,0,1,1
+R,Does the company have a strategy on waste management?,q_0069,llm,100,3,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,embedding,20,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,embedding,50,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,embedding,100,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,llm,20,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,llm,50,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0070,llm,100,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,embedding,20,3,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,embedding,50,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,embedding,100,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,llm,20,3,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,llm,50,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0072,llm,100,3,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,embedding,20,14,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,embedding,50,14,6,6,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,embedding,100,14,13,13,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,llm,20,14,2,1,1,0,-1
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,llm,50,14,6,3,3,0,-3
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0073,llm,100,14,13,10,4,1,-3
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,embedding,20,16,8,8,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,embedding,50,16,13,13,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,embedding,100,16,16,15,1,0,-1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,llm,20,16,8,7,2,1,-1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,llm,50,16,13,11,3,1,-2
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0074,llm,100,16,16,12,4,0,-4
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,embedding,20,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,embedding,50,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,embedding,100,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,llm,20,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,llm,50,2,2,2,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0075,llm,100,2,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,embedding,20,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,embedding,50,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,embedding,100,3,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,llm,20,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,llm,50,3,1,2,0,1,1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0076,llm,100,3,2,3,0,1,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,embedding,20,2,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,embedding,50,2,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,embedding,100,2,1,2,0,1,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,llm,20,2,1,0,1,0,-1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,llm,50,2,1,0,1,0,-1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0077,llm,100,2,1,1,1,1,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,embedding,20,1,0,0,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,embedding,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,embedding,100,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,llm,20,1,0,1,0,1,1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,llm,50,1,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0078,llm,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,embedding,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,embedding,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,embedding,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,llm,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,llm,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0080,llm,100,1,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,embedding,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,embedding,50,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,embedding,100,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,llm,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,llm,50,6,3,6,0,3,3
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0081,llm,100,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,embedding,20,2,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,embedding,50,2,1,2,0,1,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,embedding,100,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,llm,20,2,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,llm,50,2,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0082,llm,100,2,2,1,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,embedding,20,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,embedding,50,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,embedding,100,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,llm,20,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,llm,50,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0085,llm,100,4,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,embedding,20,9,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,embedding,50,9,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,embedding,100,9,9,9,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,llm,20,9,4,5,1,2,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,llm,50,9,6,8,1,3,2
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0086,llm,100,9,9,8,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,embedding,20,5,4,4,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,embedding,50,5,4,4,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,embedding,100,5,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,llm,20,5,4,2,2,0,-2
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,llm,50,5,4,2,2,0,-2
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0087,llm,100,5,5,2,3,0,-3
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,embedding,20,1,0,0,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,embedding,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,embedding,100,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,llm,20,1,0,1,0,1,1
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,llm,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0090,llm,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,embedding,20,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,embedding,50,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,embedding,100,3,3,3,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,llm,20,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,llm,50,3,1,2,0,1,1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0091,llm,100,3,3,3,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,embedding,20,5,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,embedding,50,5,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,embedding,100,5,4,4,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,llm,20,5,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,llm,50,5,0,3,0,3,3
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0092,llm,100,5,4,5,0,1,1
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,embedding,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,embedding,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,embedding,100,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,llm,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,llm,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0095,llm,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,embedding,20,3,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,embedding,50,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,embedding,100,3,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,llm,20,3,0,0,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,llm,50,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0096,llm,100,3,2,3,0,1,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,embedding,20,1,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,embedding,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,embedding,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,llm,20,1,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,llm,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0097,llm,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,embedding,20,3,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,embedding,50,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,embedding,100,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,llm,20,3,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,llm,50,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0098,llm,100,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,embedding,20,3,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,embedding,50,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,embedding,100,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,llm,20,3,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,llm,50,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0099,llm,100,3,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,embedding,20,5,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,embedding,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,embedding,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,llm,20,5,2,4,0,2,2
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,llm,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0104,llm,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,embedding,20,5,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,embedding,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,embedding,100,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,llm,20,5,3,4,0,1,1
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,llm,50,5,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0105,llm,100,5,5,5,0,0,0
+R,Does the company have a strategy on waste management?,q_0106,embedding,20,5,3,3,0,0,0
+R,Does the company have a strategy on waste management?,q_0106,embedding,50,5,5,5,0,0,0
+R,Does the company have a strategy on waste management?,q_0106,embedding,100,5,5,5,0,0,0
+R,Does the company have a strategy on waste management?,q_0106,llm,20,5,3,2,2,1,-1
+R,Does the company have a strategy on waste management?,q_0106,llm,50,5,5,2,3,0,-3
+R,Does the company have a strategy on waste management?,q_0106,llm,100,5,5,2,3,0,-3
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,embedding,20,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,embedding,50,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,embedding,100,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,llm,20,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,llm,50,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0107,llm,100,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,embedding,20,7,4,4,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,embedding,50,7,5,5,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,embedding,100,7,7,7,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,llm,20,7,4,2,2,0,-2
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,llm,50,7,5,3,2,0,-2
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0109,llm,100,7,7,3,4,0,-4
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,embedding,20,4,3,3,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,embedding,50,4,3,3,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,embedding,100,4,4,4,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,llm,20,4,3,2,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,llm,50,4,3,2,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0110,llm,100,4,4,2,2,0,-2
+R,Does the company provide definitions for climate change adaptation?,q_0111,embedding,20,3,3,3,0,0,0
+R,Does the company provide definitions for climate change adaptation?,q_0111,embedding,50,3,3,3,0,0,0
+R,Does the company provide definitions for climate change adaptation?,q_0111,embedding,100,3,3,3,0,0,0
+R,Does the company provide definitions for climate change adaptation?,q_0111,llm,20,3,3,2,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0111,llm,50,3,3,2,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0111,llm,100,3,3,2,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,embedding,20,4,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,embedding,50,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,embedding,100,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,llm,20,4,2,4,0,2,2
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,llm,50,4,4,4,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0112,llm,100,4,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,embedding,20,6,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,embedding,50,6,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,embedding,100,6,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,llm,20,6,4,3,1,0,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,llm,50,6,5,4,2,1,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0113,llm,100,6,5,4,2,1,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,embedding,20,4,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,embedding,50,4,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,embedding,100,4,2,3,1,2,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,llm,20,4,1,0,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,llm,50,4,1,1,1,1,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0114,llm,100,4,2,1,2,1,-1
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,embedding,20,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,embedding,50,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,embedding,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,llm,20,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,llm,50,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0115,llm,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,embedding,20,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,embedding,50,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,embedding,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,llm,20,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,llm,50,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0116,llm,100,1,1,1,0,0,0
+R,Does the company have a strategy on waste management?,q_0117,embedding,20,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0117,embedding,50,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0117,embedding,100,1,1,1,0,0,0
+R,Does the company have a strategy on waste management?,q_0117,llm,20,1,0,0,0,0,0
+R,Does the company have a strategy on waste management?,q_0117,llm,50,1,0,1,0,1,1
+R,Does the company have a strategy on waste management?,q_0117,llm,100,1,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,embedding,20,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,embedding,50,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,embedding,100,3,3,3,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,llm,20,3,2,2,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,llm,50,3,2,3,0,1,1
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0120,llm,100,3,3,3,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,embedding,20,7,3,2,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,embedding,50,7,4,3,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,embedding,100,7,7,6,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,llm,20,7,3,2,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,llm,50,7,4,3,1,0,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0121,llm,100,7,7,6,1,0,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,embedding,20,8,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,embedding,50,8,7,7,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,embedding,100,8,8,8,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,llm,20,8,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,llm,50,8,7,7,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0124,llm,100,8,8,8,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,embedding,20,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,embedding,50,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,embedding,100,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,llm,20,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,llm,50,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0125,llm,100,1,1,1,0,0,0
+R,Does the company provide definitions for climate change adaptation?,q_0127,embedding,20,1,1,0,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0127,embedding,50,1,1,0,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0127,embedding,100,1,1,0,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0127,llm,20,1,1,0,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0127,llm,50,1,1,0,1,0,-1
+R,Does the company provide definitions for climate change adaptation?,q_0127,llm,100,1,1,0,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,embedding,20,9,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,embedding,50,9,8,8,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,embedding,100,9,9,9,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,llm,20,9,5,7,0,2,2
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,llm,50,9,8,9,0,1,1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0128,llm,100,9,9,9,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,embedding,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,embedding,50,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,embedding,100,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,llm,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,llm,50,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0129,llm,100,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,embedding,20,3,0,0,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,embedding,50,3,3,3,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,embedding,100,3,3,3,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,llm,20,3,0,1,0,1,1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,llm,50,3,3,2,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0130,llm,100,3,3,2,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,embedding,20,21,3,3,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,embedding,50,21,5,5,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,embedding,100,21,10,10,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,llm,20,21,3,4,0,1,1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,llm,50,21,5,8,0,3,3
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0133,llm,100,21,10,10,1,1,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,embedding,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,embedding,50,6,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,embedding,100,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,llm,20,6,3,3,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,llm,50,6,4,5,0,1,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0134,llm,100,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,embedding,20,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,embedding,50,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,embedding,100,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,llm,20,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,llm,50,2,2,2,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0135,llm,100,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,embedding,20,6,3,3,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,embedding,50,6,5,5,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,embedding,100,6,6,6,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,llm,20,6,3,3,2,2,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,llm,50,6,5,3,2,0,-2
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0136,llm,100,6,6,3,3,0,-3
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,embedding,20,2,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,embedding,50,2,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,embedding,100,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,llm,20,2,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,llm,50,2,1,2,0,1,1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0138,llm,100,2,2,2,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,embedding,20,10,4,4,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,embedding,50,10,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,embedding,100,10,8,8,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,llm,20,10,4,3,1,0,-1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,llm,50,10,6,7,1,2,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0139,llm,100,10,8,8,1,1,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,embedding,20,8,3,3,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,embedding,50,8,5,5,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,embedding,100,8,7,7,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,llm,20,8,3,2,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,llm,50,8,5,5,2,2,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0140,llm,100,8,7,6,2,1,-1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,embedding,20,4,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,embedding,50,4,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,embedding,100,4,3,3,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,llm,20,4,1,1,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,llm,50,4,1,2,0,1,1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0141,llm,100,4,3,4,0,1,1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,embedding,20,3,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,embedding,50,3,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,embedding,100,3,2,3,0,1,1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,llm,20,3,1,0,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,llm,50,3,2,1,1,0,-1
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0143,llm,100,3,2,2,1,1,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,embedding,20,8,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,embedding,50,8,7,7,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,embedding,100,8,8,8,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,llm,20,8,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,llm,50,8,7,8,0,1,1
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0144,llm,100,8,8,8,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,embedding,20,8,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,embedding,50,8,3,3,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,embedding,100,8,4,4,1,1,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,llm,20,8,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,llm,50,8,3,3,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0145,llm,100,8,4,5,1,2,1
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,embedding,20,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,embedding,50,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,embedding,100,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,llm,20,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,llm,50,2,2,2,0,0,0
+R,Does the company have any engagements with industry peers in relation to climate change?,q_0146,llm,100,2,2,2,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,embedding,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,embedding,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,embedding,100,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,llm,20,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,llm,50,1,1,1,0,0,0
+R,Does the company report the climate change scenarios used to test the resilience of its business strategy?,q_0148,llm,100,1,1,1,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,embedding,20,6,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,embedding,50,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,embedding,100,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,llm,20,6,5,5,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,llm,50,6,6,6,0,0,0
+R,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,q_0149,llm,100,6,6,6,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,embedding,20,1,0,0,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,embedding,50,1,1,0,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,embedding,100,1,1,0,1,0,-1
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,llm,20,1,0,0,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,llm,50,1,1,1,0,0,0
+R,Has the company identified any synergies between its climate change adaptation goals and other business goals?,q_0150,llm,100,1,1,1,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,embedding,20,6,5,5,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,embedding,50,6,6,6,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,embedding,100,6,6,6,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,llm,20,6,5,5,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,llm,50,6,6,6,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0152,llm,100,6,6,6,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,embedding,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,embedding,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,embedding,100,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,llm,20,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,llm,50,1,1,1,0,0,0
+R,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",q_0153,llm,100,1,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,embedding,20,3,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,embedding,50,3,3,3,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,embedding,100,3,3,3,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,llm,20,3,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,llm,50,3,3,2,1,0,-1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0154,llm,100,3,3,2,1,0,-1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,embedding,20,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,embedding,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,embedding,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,llm,20,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,llm,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0155,llm,100,1,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,embedding,20,2,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,embedding,50,2,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,embedding,100,2,2,2,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,llm,20,2,1,1,0,0,0
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,llm,50,2,2,1,1,0,-1
+R,Does the company encourage downstream partners to carry out climate-related risk assessments?,q_0156,llm,100,2,2,1,1,0,-1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,embedding,20,2,0,0,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,embedding,50,2,1,1,1,1,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,embedding,100,2,2,1,1,0,-1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,llm,20,2,0,0,0,0,0
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,llm,50,2,1,2,0,1,1
+R,Does the company have a specific process in place to identify risks arising from climate change?,q_0157,llm,100,2,2,2,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,embedding,20,3,1,1,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,embedding,50,3,3,3,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,embedding,100,3,3,3,0,0,0
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,llm,20,3,1,2,0,1,1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,llm,50,3,3,2,1,0,-1
+R,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,q_0159,llm,100,3,3,2,1,0,-1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,embedding,20,1,0,0,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,embedding,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,embedding,100,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,llm,20,1,0,1,0,1,1
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,llm,50,1,1,1,0,0,0
+R,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,q_0160,llm,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,embedding,20,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,embedding,50,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,embedding,100,7,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,llm,20,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,llm,50,7,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0161,llm,100,7,4,5,0,1,1
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,embedding,20,8,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,embedding,50,8,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,embedding,100,8,5,5,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,llm,20,8,3,3,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,llm,50,8,4,4,0,0,0
+R,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,q_0162,llm,100,8,5,5,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,embedding,20,1,0,0,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,embedding,50,1,0,0,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,embedding,100,1,1,1,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,llm,20,1,0,0,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,llm,50,1,0,1,0,1,1
+R,Does the company identify any impacts of its business activities on the environment?,q_0164,llm,100,1,1,1,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,embedding,20,2,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,embedding,50,2,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,embedding,100,2,2,2,0,0,0
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,llm,20,2,2,1,1,0,-1
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,llm,50,2,2,1,1,0,-1
+R,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,q_0167,llm,100,2,2,1,1,0,-1
+R,Does the company have a strategy on waste management?,q_0168,embedding,20,8,6,6,0,0,0
+R,Does the company have a strategy on waste management?,q_0168,embedding,50,8,8,8,0,0,0
+R,Does the company have a strategy on waste management?,q_0168,embedding,100,8,8,8,0,0,0
+R,Does the company have a strategy on waste management?,q_0168,llm,20,8,6,4,3,1,-2
+R,Does the company have a strategy on waste management?,q_0168,llm,50,8,8,4,4,0,-4
+R,Does the company have a strategy on waste management?,q_0168,llm,100,8,8,4,4,0,-4
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,embedding,20,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,embedding,50,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,embedding,100,3,3,3,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,llm,20,3,2,2,0,0,0
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,llm,50,3,2,3,0,1,1
+R,Does the company identify any impacts of its business activities on the environment?,q_0169,llm,100,3,3,3,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,embedding,20,8,1,1,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,embedding,50,8,6,6,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,embedding,100,8,8,8,0,0,0
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,llm,20,8,1,4,0,3,3
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,llm,50,8,6,4,2,0,-2
+R,Does the company report short-term actions taken or planned to reduce its waste generation?,q_0171,llm,100,8,8,4,4,0,-4
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,embedding,20,42,5,5,0,0,0
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,embedding,50,42,7,7,0,0,0
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,embedding,100,42,11,11,0,0,0
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,llm,20,42,5,5,0,0,0
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,llm,50,42,7,8,0,1,1
+G,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?,llm,100,42,11,13,0,2,2
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,embedding,20,44,5,5,0,0,0
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,embedding,50,44,9,9,0,0,0
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,embedding,100,44,13,13,0,0,0
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,llm,20,44,5,6,0,1,1
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,llm,50,44,9,10,0,1,1
+G,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?,llm,100,44,13,14,0,1,1
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,embedding,20,23,0,0,0,0,0
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,embedding,50,23,0,0,0,0,0
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,embedding,100,23,1,1,0,0,0
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,llm,20,23,0,0,0,0,0
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,llm,50,23,0,0,0,0,0
+G,Does the company encourage downstream partners to carry out climate-related risk assessments?,Does the company encourage downstream partners to carry out climate-related risk assessments?,llm,100,23,1,0,1,0,-1
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,embedding,20,38,1,1,0,0,0
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,embedding,50,38,2,2,0,0,0
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,embedding,100,38,4,4,0,0,0
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,llm,20,38,1,0,1,0,-1
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,llm,50,38,2,1,1,0,-1
+G,Does the company have a specific process in place to identify risks arising from climate change?,Does the company have a specific process in place to identify risks arising from climate change?,llm,100,38,4,3,1,0,-1
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,embedding,20,26,3,3,0,0,0
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,embedding,50,26,6,6,0,0,0
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,embedding,100,26,9,9,0,0,0
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,llm,20,26,3,4,0,1,1
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,llm,50,26,6,5,1,0,-1
+G,Does the company have a strategy on waste management?,Does the company have a strategy on waste management?,llm,100,26,9,8,1,0,-1
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,embedding,20,28,3,3,0,0,0
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,embedding,50,28,3,3,0,0,0
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,embedding,100,28,4,4,0,0,0
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,llm,20,28,3,2,1,0,-1
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,llm,50,28,3,2,1,0,-1
+G,Does the company have any engagements with industry peers in relation to climate change?,Does the company have any engagements with industry peers in relation to climate change?,llm,100,28,4,3,2,1,-1
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,embedding,20,16,2,2,0,0,0
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,embedding,50,16,2,2,0,0,0
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,embedding,100,16,3,3,0,0,0
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,llm,20,16,2,2,0,0,0
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,llm,50,16,2,2,0,0,0
+G,Does the company identify any impacts of its business activities on the environment?,Does the company identify any impacts of its business activities on the environment?,llm,100,16,3,3,1,1,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,embedding,20,4,0,0,0,0,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,embedding,50,4,0,0,0,0,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,embedding,100,4,0,0,0,0,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,llm,20,4,0,0,0,0,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,llm,50,4,0,0,0,0,0
+G,Does the company provide definitions for climate change adaptation?,Does the company provide definitions for climate change adaptation?,llm,100,4,0,0,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",embedding,20,8,2,2,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",embedding,50,8,2,2,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",embedding,100,8,3,3,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",llm,20,8,2,2,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",llm,50,8,2,2,0,0,0
+G,"Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?","Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",llm,100,8,3,3,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,embedding,20,3,0,0,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,embedding,50,3,0,0,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,embedding,100,3,0,0,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,llm,20,3,0,0,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,llm,50,3,0,0,0,0,0
+G,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,Does the company report a plan to engage with downstream partners on water consumption or water pollution?,llm,100,3,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,embedding,20,30,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,embedding,50,30,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,embedding,100,30,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,llm,20,30,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,llm,50,30,0,0,0,0,0
+G,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,Does the company report how adjustments to its business operations will allow it to adapt to climate change?,llm,100,30,0,0,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,embedding,20,28,3,3,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,embedding,50,28,7,7,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,embedding,100,28,8,8,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,llm,20,28,3,3,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,llm,50,28,7,7,0,0,0
+G,Does the company report short-term actions taken or planned to reduce its waste generation?,Does the company report short-term actions taken or planned to reduce its waste generation?,llm,100,28,8,7,1,0,-1
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,embedding,20,53,2,2,0,0,0
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,embedding,50,53,4,4,0,0,0
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,embedding,100,53,9,9,0,0,0
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,llm,20,53,2,2,0,0,0
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,llm,50,53,4,4,0,0,0
+G,Does the company report the climate change scenarios used to test the resilience of its business strategy?,Does the company report the climate change scenarios used to test the resilience of its business strategy?,llm,100,53,9,9,0,0,0
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,embedding,20,27,0,0,0,0,0
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,embedding,50,27,0,0,0,0,0
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,embedding,100,27,1,1,0,0,0
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,llm,20,27,0,0,0,0,0
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,llm,50,27,0,1,0,1,1
+G,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?,llm,100,27,1,2,0,1,1
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,embedding,20,89,1,1,0,0,0
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,embedding,50,89,3,3,0,0,0
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,embedding,100,89,4,4,0,0,0
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,llm,20,89,1,1,0,0,0
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,llm,50,89,3,4,0,1,1
+G,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,Does the company seek to adjust its business model to better provide climate change adaptation products and services?,llm,100,89,4,5,0,1,1
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,embedding,20,58,2,2,0,0,0
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,embedding,50,58,6,6,0,0,0
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,embedding,100,58,8,8,0,0,0
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,llm,20,58,2,2,0,0,0
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,llm,50,58,6,6,0,0,0
+G,Has the company identified any synergies between its climate change adaptation goals and other business goals?,Has the company identified any synergies between its climate change adaptation goals and other business goals?,llm,100,58,8,8,0,0,0
