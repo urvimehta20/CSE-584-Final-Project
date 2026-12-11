@@ -88,9 +88,15 @@ def _fake_arxiv(root):
 
 
 def test_end_to_end_with_fake_corpora(tmp_path, monkeypatch):
+<<<<<<< HEAD
     from fakes import fake_cqa
     _fake_arxiv(tmp_path / "arxiv")
     fake_cqa(tmp_path)
+=======
+    from test_phase4 import _fake_cqa
+    _fake_arxiv(tmp_path / "arxiv")
+    _fake_cqa(tmp_path)
+>>>>>>> origin/baseline-eval
     monkeypatch.setattr(pd5, "ARX", tmp_path / "arxiv")
     for mod in (p5, rep):
         monkeypatch.setattr(mod, "OUT", tmp_path / "p5")

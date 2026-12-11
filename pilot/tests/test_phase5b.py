@@ -39,8 +39,13 @@ def test_token_curve_matches_original_functions():
 
 
 def test_end_to_end_on_fake_scifact(tmp_path, monkeypatch):
+<<<<<<< HEAD
     from fakes import _n, fake_scifact
     fake_scifact(tmp_path)
+=======
+    from test_phase4 import _fake_scifact, _n
+    _fake_scifact(tmp_path)
+>>>>>>> origin/baseline-eval
     monkeypatch.setattr(db, "BEIR_RAW", tmp_path)
     monkeypatch.setattr(bi, "CACHE", tmp_path / "bm25")
     monkeypatch.setattr(p2, "OUT", tmp_path / "p2")

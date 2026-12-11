@@ -1,0 +1,16 @@
+INFO  run: 2026-11-30T01:06:42.385408+00:00 | smoke=1000
+PASS  arxiv-small results present: all families
+PASS  arxiv-small exact top-10 matches the provided ground truth: mean overlap 1.0000
+PASS  arxiv-small exact index retention: 1.0000
+PASS  arxiv-small every document stored after the update (human topics: once per topic): ok
+PASS  arxiv-small routed_flat_human: retention grows with r: [0.857, 0.931, 0.945, 0.955, 0.965, 0.975, 0.986, 0.991, 0.994, 0.999]
+PASS  arxiv-small routed_flat_kmeans: retention grows with r: [0.575, 0.748, 0.844, 0.894, 0.917, 0.933, 0.956, 0.972, 0.987, 0.998]
+INFO  arxiv-small topics: 23 human topics, 1.42 per doc; mixes narrow 231, broad 65 of 500
+PASS  cqadupstack-smoke results present: all families
+PASS  cqadupstack-smoke exact top-10 matches Phase 2 dense: mean overlap 1.0000
+PASS  cqadupstack-smoke exact index retention: 1.0000
+PASS  cqadupstack-smoke every document stored after the update (human topics: once per topic): ok
+PASS  cqadupstack-smoke routed_flat_human: retention grows with r: [0.659, 0.808, 0.874, 0.926, 0.959, 0.971, 0.988, 0.997]
+PASS  cqadupstack-smoke routed_flat_kmeans: retention grows with r: [0.631, 0.794, 0.867, 0.924, 0.947, 0.966, 0.987, 0.997]
+INFO  cqadupstack-smoke topics: 12 human topics, 1.00 per doc; mixes narrow 51, broad 109 of 217
+INFO  result: 0 FAIL

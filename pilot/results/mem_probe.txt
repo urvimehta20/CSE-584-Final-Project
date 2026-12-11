@@ -1,0 +1,9 @@
+2026-11-28 19:40:03 | Windows-10-10.0.26300-SP0 | python 3.11.5
+1 start                                python      16 MB | system  48.8% used,  3.8 of  7.4 GB free
+2 import torch                         python     376 MB | system  54.0% used,  3.4 of  7.4 GB free | torch 2.6.0+cu124
+3 CUDA init                            python     491 MB | system  55.6% used,  3.3 of  7.4 GB free | NVIDIA GeForce RTX 3050 Laptop GPU
+4 model loaded                         python     716 MB | system  58.9% used,  3.0 of  7.4 GB free | GPU mem 127 MB
+5 CQADupStack loaded                   python     804 MB | system  59.7% used,  3.0 of  7.4 GB free | 457199 posts, 114s
+6 streamed all texts once              python     812 MB | system  59.8% used,  3.0 of  7.4 GB free | 426M chars, 1s
+7 embedded 2,000 posts (fp32)          python    1132 MB | system  64.1% used,  2.7 of  7.4 GB free | 282 texts/s, GPU peak 728 MB
+8 embedded 2,000 posts (fp16)          python    1355 MB | system  66.9% used,  2.5 of  7.4 GB free | 692 texts/s, GPU peak 371 MB, min cosine vs fp32 1.0000

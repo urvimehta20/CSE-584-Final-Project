@@ -16,11 +16,18 @@ def test_climretrieve_structure_and_regression():
     assert rep.n_fail == 0, "\n".join(rep.lines)
 
 
+<<<<<<< HEAD
 def test_legacy_harness_is_skipped():
     rep, summary = pc.Report(), {"regression": {}}
     pc.harness_check(rep, summary)
     assert rep.n_fail == 0, "\n".join(rep.lines)
     assert any("SKIP" in line and "filter-v2" in line for line in rep.lines)
+=======
+def test_existing_harness_reproduces_b_leaf():
+    rep, summary = pc.Report(), {"regression": {}}
+    pc.harness_check(rep, summary)
+    assert rep.n_fail == 0, "\n".join(rep.lines)
+>>>>>>> origin/baseline-eval
 
 
 @pytest.mark.skipif(not (BEIR_RAW / "scifact").exists() or not (BEIR_RAW / "cqadupstack").exists(),

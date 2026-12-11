@@ -1,0 +1,131 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{lewis2020rag}
+\citation{thakur2021beir,muennighoff2023mteb}
+\citation{schimanski2024climretrieve}
+\citation{iff2025fanns}
+\citation{thakur2021beir}
+\citation{muennighoff2023mteb}
+\citation{khattab2020colbert}
+\citation{formal2021splade}
+\citation{robertson2009bm25}
+\citation{cormack2009rrf}
+\citation{karpukhin2020dpr}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{1}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{II}{1}{Related Work}{section.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {II-}0a}Retrieval benchmarks.}{1}{paragraph.2.0.0.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {II-}0b}Hybrid ranking.}{1}{paragraph.2.0.0.2}\protected@file@percent }
+\citation{sarthi2024raptor}
+\citation{edge2024graphrag}
+\citation{iff2025fanns}
+\citation{malkov2018hnsw}
+\citation{jegou2011ivf}
+\citation{xiao2023bge}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {II-}0c}Hierarchical RAG for generation.}{2}{paragraph.2.0.0.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {II-}0d}Filtered ANN.}{2}{paragraph.2.0.0.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {II-}0e}Metadata filters.}{2}{paragraph.2.0.0.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Architecture}{2}{section.3}\protected@file@percent }
+\newlabel{sec:arch}{{III}{2}{Architecture}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Corpus and embeddings}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Unfiltered rankers}{2}{subsection.3.2}\protected@file@percent }
+\newlabel{eq:dense}{{1}{2}{Unfiltered rankers}{equation.1}{}}
+\newlabel{eq:bm25}{{2}{2}{Unfiltered rankers}{equation.2}{}}
+\newlabel{eq:hyb}{{3}{2}{Unfiltered rankers}{equation.3}{}}
+\newlabel{eq:rrf}{{4}{2}{Unfiltered rankers}{equation.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Topic structures}{2}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {III-C}0a}Soft assignment.}{2}{paragraph.3.3.0.1}\protected@file@percent }
+\newlabel{eq:mem}{{5}{2}{Soft assignment}{equation.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Filters, not re-rankers}{2}{subsection.3.4}\protected@file@percent }
+\newlabel{eq:keep}{{6}{2}{Filters, not re-rankers}{equation.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Pipeline. Hybrid fusion of dense cosine and BM25 is the unfiltered ranker. A topic filter never re-scores: it keeps a subset of that list. RQ1 measures evidence quality of the filtered list. RQ2 measures whether routing the same topics into partitioned ANN indexes beats a single HNSW/IVF index after storage and updates.}}{3}{figure.1}\protected@file@percent }
+\newlabel{fig:pipeline}{{1}{3}{Pipeline. Hybrid fusion of dense cosine and BM25 is the unfiltered ranker. A topic filter never re-scores: it keeps a subset of that list. RQ1 measures evidence quality of the filtered list. RQ2 measures whether routing the same topics into partitioned ANN indexes beats a single HNSW/IVF index after storage and updates}{figure.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Hand-written ESG taxonomy used on ClimRetrieve. Node \emph  {descriptions} (not names) are embedded with bge-small; documents are assigned by~\eqref  {eq:mem}. SciFact uses a separately committed $3\times 14$ biomedical tree of the same shape.}}{3}{figure.2}\protected@file@percent }
+\newlabel{fig:esg}{{2}{3}{Hand-written ESG taxonomy used on ClimRetrieve. Node \emph {descriptions} (not names) are embedded with bge-small; documents are assigned by~\eqref {eq:mem}. SciFact uses a separately committed $3\times 14$ biomedical tree of the same shape}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Matched-selectivity filter. The hybrid order is frozen; the topic structure only decides membership of the candidate set. A quality drop versus unfiltered hybrid is therefore entirely from deleted documents.}}{3}{figure.3}\protected@file@percent }
+\newlabel{fig:filter}{{3}{3}{Matched-selectivity filter. The hybrid order is frozen; the topic structure only decides membership of the candidate set. A quality drop versus unfiltered hybrid is therefore entirely from deleted documents}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-E}}Routed indexes (RQ2)}{3}{subsection.3.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Storage cost of routing. Multi-topic documents are written once per topic. On arXiv-medium that is a $1.37\times $ vector blow-up versus a single HNSW graph of the same embeddings.}}{3}{figure.4}\protected@file@percent }
+\newlabel{fig:routed}{{4}{3}{Storage cost of routing. Multi-topic documents are written once per topic. On arXiv-medium that is a $1.37\times $ vector blow-up versus a single HNSW graph of the same embeddings}{figure.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Datasets. ClimRetrieve extra-10 questions are secondary and never mixed with core-16.}}{3}{table.1}\protected@file@percent }
+\newlabel{tab:data}{{I}{3}{Datasets. ClimRetrieve extra-10 questions are secondary and never mixed with core-16}{table.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Experimental Setup}{3}{section.4}\protected@file@percent }
+\newlabel{sec:setup}{{IV}{3}{Experimental Setup}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Datasets}{3}{subsection.4.1}\protected@file@percent }
+\citation{holm1979}
+\newlabel{eq:cr}{{7}{4}{Datasets}{equation.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Viability and statistics}{4}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Cost accounting}{4}{subsection.4.3}\protected@file@percent }
+\newlabel{eq:qstar}{{8}{4}{Cost accounting}{equation.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Results}{4}{section.5}\protected@file@percent }
+\newlabel{sec:results}{{V}{4}{Results}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}The best standalone ranker is hybrid, not dense}{4}{subsection.5.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Unfiltered rankers, pooled held-out 2-fold (seed 42). Best method in bold. ClimRetrieve primary is capped R@50; SciFact and CQADupStack are nDCG@10.}}{4}{table.2}\protected@file@percent }
+\newlabel{tab:phase2}{{II}{4}{Unfiltered rankers, pooled held-out 2-fold (seed 42). Best method in bold. ClimRetrieve primary is capped R@50; SciFact and CQADupStack are nDCG@10}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Best matched filter vs.\ unfiltered hybrid (nested selection). Viability $=$ ratio $\ge 0.98$.}}{4}{table.3}\protected@file@percent }
+\newlabel{tab:rq1}{{III}{4}{Best matched filter vs.\ unfiltered hybrid (nested selection). Viability $=$ ratio $\ge 0.98$}{table.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces RQ1 frontier on ClimRetrieve~R (left) and SciFact (right): primary metric versus achieved selectivity. The dashed line is unfiltered hybrid. Points that sit on the line keep most of the corpus; points that actually prune fall below it. Generated from \texttt  {phase3\_results.json}.}}{4}{figure.5}\protected@file@percent }
+\newlabel{fig:frontier}{{5}{4}{RQ1 frontier on ClimRetrieve~R (left) and SciFact (right): primary metric versus achieved selectivity. The dashed line is unfiltered hybrid. Points that sit on the line keep most of the corpus; points that actually prune fall below it. Generated from \texttt {phase3\_results.json}}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Topic filters do not beat unfiltered hybrid at matched selectivity}{4}{subsection.5.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces ClimRetrieve~R matched cells (unfiltered hybrid $=0.844$). Harmful misses $=$ share of gold that unfiltered hybrid had in its top 50 and the filter removed. Oracle/random keep the same number of documents (100 seeds).}}{5}{table.4}\protected@file@percent }
+\newlabel{tab:rgrid}{{IV}{5}{ClimRetrieve~R matched cells (unfiltered hybrid $=0.844$). Harmful misses $=$ share of gold that unfiltered hybrid had in its top 50 and the filter removed. Oracle/random keep the same number of documents (100 seeds)}{table.4}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {V-B}0a}$k$-means matches or beats the hand taxonomy.}{5}{paragraph.5.2.0.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {V-B}0b}The filter mostly deletes gold the ranker already ranked low.}{5}{paragraph.5.2.0.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Combining indexes: routing does not beat HNSW, and it stores more vectors}{5}{subsection.5.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces arXiv-medium, mixed queries. Latency is one thread, one query at a time. HNSW/routed-HNSW timings include families measured without the 50-query warm-up (protocol amendment).}}{5}{table.5}\protected@file@percent }
+\newlabel{tab:ann}{{V}{5}{arXiv-medium, mixed queries. Latency is one thread, one query at a time. HNSW/routed-HNSW timings include families measured without the 50-query warm-up (protocol amendment)}{table.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Pareto of query latency versus neighbor retention@10 on arXiv-medium mixed queries. Unfiltered HNSW (ef $=16,32,64,128$) occupies the accurate-and-fast front. Routed HNSW-$k$-means appears at the inaccurate cheap end ($\approx 0.92$\,ms, retention $0.61$). Generated from \texttt  {phase5\_results.json}.}}{5}{figure.6}\protected@file@percent }
+\newlabel{fig:pareto}{{6}{5}{Pareto of query latency versus neighbor retention@10 on arXiv-medium mixed queries. Unfiltered HNSW (ef $=16,32,64,128$) occupies the accurate-and-fast front. Routed HNSW-$k$-means appears at the inaccurate cheap end ($\approx 0.92$\,ms, retention $0.61$). Generated from \texttt {phase5\_results.json}}{figure.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces arXiv-medium mixed queries, retention@10 $\ge 0.90$. ``Below $N$'' means cheaper build but slower queries: the baseline catches up after $N$ queries. Storage $\times $ is stored-vector ratio versus the baseline.}}{5}{table.6}\protected@file@percent }
+\newlabel{tab:qstar}{{VI}{5}{arXiv-medium mixed queries, retention@10 $\ge 0.90$. ``Below $N$'' means cheaper build but slower queries: the baseline catches up after $N$ queries. Storage $\times $ is stored-vector ratio versus the baseline}{table.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Recall of gold inside a prompt-token budget (aggressive $t=0.10$ operating point). Tokenizer \texttt  {o200k\_base}${}+8$ per chunk. Unfiltered hybrid is the black curve. Generated from \texttt  {phase5b\_results.json}.}}{6}{figure.7}\protected@file@percent }
+\newlabel{fig:tokens}{{7}{6}{Recall of gold inside a prompt-token budget (aggressive $t=0.10$ operating point). Tokenizer \texttt {o200k\_base}${}+8$ per chunk. Unfiltered hybrid is the black curve. Generated from \texttt {phase5b\_results.json}}{figure.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Left: share of ClimRetrieve~R queries that reach 80\% of their gold as a function of target selectivity. Unfiltered hybrid reaches 80\% for every query. Right: arXiv-medium stored vectors and on-disk index size; human-topic routing is the $1.37\times $ bar group.}}{6}{figure.8}\protected@file@percent }
+\newlabel{fig:reach}{{8}{6}{Left: share of ClimRetrieve~R queries that reach 80\% of their gold as a function of target selectivity. Unfiltered hybrid reaches 80\% for every query. Right: arXiv-medium stored vectors and on-disk index size; human-topic routing is the $1.37\times $ bar group}{figure.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Prompt tokens: aggressive filters make 80\% recall unreachable}{6}{subsection.5.4}\protected@file@percent }
+\newlabel{sec:tokens}{{\mbox  {V-D}}{6}{Prompt tokens: aggressive filters make 80\% recall unreachable}{subsection.5.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Original follow-up (dense control A): capped Recall@50 versus selectivity on ClimRetrieve R (left) and G (right). B$_{\mathrm  {pillar}}$ sits at high selectivity with no Recall@50 gain. Re-run from \texttt  {followup\_results.json}.}}{6}{figure.9}\protected@file@percent }
+\newlabel{fig:followup}{{9}{6}{Original follow-up (dense control A): capped Recall@50 versus selectivity on ClimRetrieve R (left) and G (right). B$_{\mathrm {pillar}}$ sits at high selectivity with no Recall@50 gain. Re-run from \texttt {followup\_results.json}}{figure.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Additional experiments from the project branches}{6}{section.6}\protected@file@percent }
+\newlabel{sec:extra}{{VI}{6}{Additional experiments from the project branches}{section.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Original A/B/D/E pilot}{6}{subsection.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Fifteen filters on dense search}{6}{subsection.6.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces Filter-v2 on ClimRetrieve R, pooled held-out, dense control A $=0.790$. $^\ast $ $=$ CI of $\Delta $ vs A entirely above 0. Re-run 2026-12-06; numbers match the committed report.}}{7}{table.7}\protected@file@percent }
+\newlabel{tab:fv2}{{VII}{7}{Filter-v2 on ClimRetrieve R, pooled held-out, dense control A $=0.790$. $^\ast $ $=$ CI of $\Delta $ vs A entirely above 0. Re-run 2026-12-06; numbers match the committed report}{table.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Filter-v2 $\Delta $ capped R@50 versus dense A on ClimRetrieve R (left) and G (right). Hybrid lexical fusion is the only consistently positive bar. Topic pruners are at or below zero.}}{7}{figure.10}\protected@file@percent }
+\newlabel{fig:fv2}{{10}{7}{Filter-v2 $\Delta $ capped R@50 versus dense A on ClimRetrieve R (left) and G (right). Hybrid lexical fusion is the only consistently positive bar. Topic pruners are at or below zero}{figure.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}CQADupStack label quality and noise (Phase 4)}{7}{subsection.6.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {VIII}{\ignorespaces Qwen2.5-7B vs BGE-small labels on ClimRetrieve (8{,}464 chunks, 454 gold). Retrieval rows are setting R, dense ranker. Re-scored from \texttt  {llm\_topics\_7b\_v1.jsonl}.}}{7}{table.8}\protected@file@percent }
+\newlabel{tab:qwen}{{VIII}{7}{Qwen2.5-7B vs BGE-small labels on ClimRetrieve (8{,}464 chunks, 454 gold). Retrieval rows are setting R, dense ranker. Re-scored from \texttt {llm\_topics\_7b\_v1.jsonl}}{table.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-D}}Soft topic bonuses on hybrid (Phase 4B)}{7}{subsection.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-E}}Qwen2.5-7B as a labeler, not a retriever}{7}{subsection.6.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Limitations}{7}{section.7}\protected@file@percent }
+\newlabel{sec:limit}{{VII}{7}{Limitations}{section.7}{}}
+\bibstyle{IEEEtran}
+\bibdata{refs}
+\bibcite{lewis2020rag}{1}
+\bibcite{thakur2021beir}{2}
+\bibcite{muennighoff2023mteb}{3}
+\bibcite{schimanski2024climretrieve}{4}
+\bibcite{iff2025fanns}{5}
+\bibcite{khattab2020colbert}{6}
+\bibcite{formal2021splade}{7}
+\bibcite{robertson2009bm25}{8}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Assignment coverage versus gold coverage. Qwen tags 43\% of paragraphs and 81.5\% of gold; forced-top-1 BGE tags everything. Re-run from frozen Qwen JSONL.}}{8}{figure.11}\protected@file@percent }
+\newlabel{fig:qwen}{{11}{8}{Assignment coverage versus gold coverage. Qwen tags 43\% of paragraphs and 81.5\% of gold; forced-top-1 BGE tags everything. Re-run from frozen Qwen JSONL}{figure.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Matched-selectivity retrieval on ClimRetrieve R: Qwen vs BGE threshold-only. Recall@50 difference $+0.052$ is not significant (CI includes 0).}}{8}{figure.12}\protected@file@percent }
+\newlabel{fig:qwenmatch}{{12}{8}{Matched-selectivity retrieval on ClimRetrieve R: Qwen vs BGE threshold-only. Recall@50 difference $+0.052$ is not significant (CI includes 0)}{figure.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion}{8}{section.8}\protected@file@percent }
+\newlabel{sec:concl}{{VIII}{8}{Conclusion}{section.8}{}}
+\@writefile{toc}{\contentsline {section}{References}{8}{section*.2}\protected@file@percent }
+\bibcite{cormack2009rrf}{9}
+\bibcite{karpukhin2020dpr}{10}
+\bibcite{sarthi2024raptor}{11}
+\bibcite{edge2024graphrag}{12}
+\bibcite{malkov2018hnsw}{13}
+\bibcite{jegou2011ivf}{14}
+\bibcite{xiao2023bge}{15}
+\bibcite{holm1979}{16}
+\gdef \@abspage@last{9}
